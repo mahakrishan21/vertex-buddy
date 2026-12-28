@@ -114,6 +114,30 @@ if tl['music'].get('drive'):
             if n3 > 64: dr[i0:i0 + n3] += lp(hp(rng.standard_normal(n3), 900), 3600) * np.exp(-np.arange(n3) / SR / 0.06) * 0.11
         tt += BEAT; k += 1
 
+# ---- energy: a beat from the start (soft and filtered until the opening), an eighth-note bass, sixteenth hats and an
+# arpeggio after the opening, with the pad and bass ducked by each kick so the track pumps
+if tl['music'].get('energy'):
+    S16 = BEAT / 4; pump = np.ones(N); tt = 2 * BEAT; k = 0
+    while tt < min(DUR - 2.0, close_at + 3.5):
+        pre = tt < OPEN - 1e-6; i0 = int(tt * SR); notes, bright = chord_at(tt + 1e-3)
+        n1 = min(N - i0, int(0.3 * SR)); x = np.arange(n1) / SR
+        if pre and n1 > 0: dr[i0:i0 + n1] += np.sin(2 * np.pi * (46 * x + (110 - 46) * 0.03 * (1 - np.exp(-x / 0.03)))) * np.exp(-x / 0.11) * 0.2
+        n2 = min(N - i0, int(0.26 * SR))
+        if n2 > 0: pump[i0:i0 + n2] = np.minimum(pump[i0:i0 + n2], 0.4 + 0.6 * (np.arange(n2) / n2) ** 1.5)
+        for q in range(4):
+            if pre and q % 2: continue
+            j0 = int((tt + q * S16) * SR); n3 = min(N - j0, int(0.045 * SR))
+            if n3 > 64: dr[j0:j0 + n3] += hp(rng.standard_normal(n3), 7000) * np.exp(-np.arange(n3) / SR / 0.012) * (0.022 if pre else (0.05 if q == 2 else 0.03))
+        for q in range(2):
+            j0 = int((tt + q * BEAT / 2) * SR); n4 = min(N - j0, int(BEAT / 2 * SR * 0.92)); x = np.arange(n4) / SR; f = midi(notes[0] - 12 + (12 if q else 0))
+            if n4 > 64: dr[j0:j0 + n4] += lp((np.sign(np.sin(2 * np.pi * f * x)) * 0.5 + np.sin(2 * np.pi * f * x)) * np.exp(-x / 0.16) * (1 - np.exp(-x / 0.004)), 500 if pre else 1100) * (0.07 if pre else 0.13)
+        if not pre:
+            for q in range(4):
+                j0 = int((tt + q * S16) * SR); n5 = min(N - j0, int(0.22 * SR)); x = np.arange(n5) / SR; f = midi(notes[(k * 4 + q) % len(notes)] + 24)
+                if n5 > 0: dr[j0:j0 + n5] += (np.sin(2 * np.pi * f * x) + 0.4 * np.sin(2 * np.pi * 2 * f * x)) * np.exp(-x / 0.07) * 0.035
+        tt += BEAT; k += 1
+    L *= pump; R *= pump; bass *= pump
+
 # ---- drama: a heartbeat before the opening, a roll into it, a deep hit there and at the mark, and a thinner beat in the quiet passage
 if tl['music'].get('drama'):
     brk = tl['music'].get('break_at', DUR); tt = np.ceil(4.0 / (2 * BEAT)) * 2 * BEAT

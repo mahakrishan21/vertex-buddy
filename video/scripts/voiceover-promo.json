@@ -1,0 +1,14 @@
+{
+ "film": "promo",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "note": "Six short lines, the way the FORMA launch film speaks: the picture carries the story, the voice only names what it shows. Times are in build/promo-kit.mjs (VOICE).",
+ "lines": [
+  { "id": "v1-check", "scene": "one", "text": "What if you never had to check?" },
+  { "id": "v2-reads", "scene": "sessions", "text": "It reads every session, once a second." },
+  { "id": "v3-buddy", "scene": "meet", "text": "A little buddy that floats above every app." },
+  { "id": "v4-miss", "scene": "needs", "text": "It hops, it chimes, and it won't let you miss it." },
+  { "id": "v5-back", "scene": "back", "text": "One click, and you're back in." },
+  { "id": "v6-name", "scene": "end", "text": "Vertex Buddy." }
+ ]
+}

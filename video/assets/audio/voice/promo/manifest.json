@@ -1,0 +1,50 @@
+{
+ "film": "promo",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "engine": "Kokoro-82M (local, via hyperframes tts)",
+ "lines": [
+  {
+   "id": "v1-check",
+   "scene": "one",
+   "text": "What if you never had to check?",
+   "file": "assets/audio/voice/promo/v1-check.wav",
+   "duration": 1.579
+  },
+  {
+   "id": "v2-reads",
+   "scene": "sessions",
+   "text": "It reads every session, once a second.",
+   "file": "assets/audio/voice/promo/v2-reads.wav",
+   "duration": 2.368
+  },
+  {
+   "id": "v3-buddy",
+   "scene": "meet",
+   "text": "A little buddy that floats above every app.",
+   "file": "assets/audio/voice/promo/v3-buddy.wav",
+   "duration": 2.581
+  },
+  {
+   "id": "v4-miss",
+   "scene": "needs",
+   "text": "It hops, it chimes, and it won't let you miss it.",
+   "file": "assets/audio/voice/promo/v4-miss.wav",
+   "duration": 2.816
+  },
+  {
+   "id": "v5-back",
+   "scene": "back",
+   "text": "One click, and you're back in.",
+   "file": "assets/audio/voice/promo/v5-back.wav",
+   "duration": 1.643
+  },
+  {
+   "id": "v6-name",
+   "scene": "end",
+   "text": "Vertex Buddy.",
+   "file": "assets/audio/voice/promo/v6-name.wav",
+   "duration": 1.131
+  }
+ ]
+}

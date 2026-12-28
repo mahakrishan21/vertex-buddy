@@ -1,0 +1,225 @@
+{
+ "film": "meet",
+ "duration": 52,
+ "fps": 30,
+ "beat": {
+  "bpm": 120,
+  "t0": 0
+ },
+ "note": "Written by build/meet.mjs from build/meet-kit.mjs. The score follows these cues; both sizes use the one mix.",
+ "cues": [
+  {
+   "type": "slot",
+   "id": "slot-1",
+   "t": 0.4
+  },
+  {
+   "type": "slot",
+   "id": "slot-2",
+   "t": 0.8
+  },
+  {
+   "type": "slot",
+   "id": "slot-3",
+   "t": 1.2
+  },
+  {
+   "type": "tap",
+   "id": "chip-tap",
+   "t": 3.5
+  },
+  {
+   "type": "burst",
+   "id": "burst-open",
+   "t": 3.6
+  },
+  {
+   "type": "tap",
+   "id": "wake-tap",
+   "t": 5.6
+  },
+  {
+   "type": "type",
+   "id": "type-hello",
+   "t": 6,
+   "n": 14,
+   "cps": 22
+  },
+  {
+   "type": "word",
+   "id": "hello",
+   "t": 6
+  },
+  {
+   "type": "type",
+   "id": "type-desk1",
+   "t": 8.1,
+   "n": 25,
+   "cps": 20
+  },
+  {
+   "type": "fly",
+   "id": "desk-fly",
+   "t": 9.6
+  },
+  {
+   "type": "slide",
+   "id": "display-in",
+   "t": 9.75
+  },
+  {
+   "type": "pop",
+   "id": "win-0",
+   "t": 10.25
+  },
+  {
+   "type": "pop",
+   "id": "win-1",
+   "t": 10.45
+  },
+  {
+   "type": "drop",
+   "id": "drop",
+   "t": 10.55
+  },
+  {
+   "type": "pop",
+   "id": "win-2",
+   "t": 10.65
+  },
+  {
+   "type": "slide",
+   "id": "window-over",
+   "t": 11
+  },
+  {
+   "type": "slide",
+   "id": "full-screen",
+   "t": 12.6
+  },
+  {
+   "type": "state",
+   "id": "state-idle",
+   "t": 14
+  },
+  {
+   "type": "state",
+   "id": "state-working",
+   "t": 15.5
+  },
+  {
+   "type": "state",
+   "id": "state-done",
+   "t": 17
+  },
+  {
+   "type": "state",
+   "id": "state-needsYou",
+   "t": 18.5
+  },
+  {
+   "type": "line",
+   "id": "five",
+   "t": 20
+  },
+  {
+   "type": "pop",
+   "id": "bubble",
+   "t": 24.25
+  },
+  {
+   "type": "type",
+   "id": "type-need",
+   "t": 24.4,
+   "n": 25,
+   "cps": 26
+  },
+  {
+   "type": "push",
+   "id": "need-zoom",
+   "t": 25.7
+  },
+  {
+   "type": "tap",
+   "id": "click",
+   "t": 27.5
+  },
+  {
+   "type": "jump",
+   "id": "window",
+   "t": 28
+  },
+  {
+   "type": "burst",
+   "id": "cast-sweep",
+   "t": 31.6
+  },
+  {
+   "type": "slide",
+   "id": "cast-cloud",
+   "t": 32
+  },
+  {
+   "type": "slide",
+   "id": "cast-pixel",
+   "t": 32.25
+  },
+  {
+   "type": "slide",
+   "id": "cast-robo",
+   "t": 32.5
+  },
+  {
+   "type": "slide",
+   "id": "cast-cozy",
+   "t": 32.75
+  },
+  {
+   "type": "hop",
+   "id": "cast-hop",
+   "t": 35.6
+  },
+  {
+   "type": "cut",
+   "id": "faces",
+   "t": 38
+  },
+  {
+   "type": "cut",
+   "id": "nine",
+   "t": 40
+  },
+  {
+   "type": "card",
+   "id": "hooks",
+   "t": 42
+  },
+  {
+   "type": "card",
+   "id": "sent",
+   "t": 43.5
+  },
+  {
+   "type": "tap",
+   "id": "pat",
+   "t": 45.8
+  },
+  {
+   "type": "type",
+   "id": "type-mark",
+   "t": 46.5,
+   "n": 12,
+   "cps": 20
+  },
+  {
+   "type": "resolve",
+   "id": "name",
+   "t": 46.5
+  },
+  {
+   "type": "end",
+   "id": "end",
+   "t": 52
+  }
+ ]
+}

@@ -1,0 +1,428 @@
+{
+ "takes": [
+  {
+   "name": "bh-idle",
+   "look": "cozy",
+   "scale": 3.2,
+   "seed": 44,
+   "preroll": 2.0,
+   "duration": 7.6,
+   "script": [
+    [
+     0,
+     "idle"
+    ]
+   ]
+  },
+  {
+   "name": "bh-working",
+   "look": "cozy",
+   "scale": 3.2,
+   "seed": 47,
+   "preroll": 1.5,
+   "duration": 5.8,
+   "script": [
+    [
+     0,
+     "working"
+    ]
+   ]
+  },
+  {
+   "name": "bh-thinking",
+   "look": "cozy",
+   "scale": 3.2,
+   "seed": 48,
+   "preroll": 2.5,
+   "duration": 5.8,
+   "script": [
+    [
+     0,
+     "thinking"
+    ]
+   ]
+  },
+  {
+   "name": "bh-walking",
+   "look": "cozy",
+   "scale": 3.2,
+   "seed": 47,
+   "preroll": 1.2,
+   "duration": 5.8,
+   "script": [
+    [
+     0,
+     "walking"
+    ]
+   ]
+  },
+  {
+   "name": "bh-following",
+   "look": "cozy",
+   "scale": 3.2,
+   "seed": 49,
+   "preroll": 1.5,
+   "duration": 5.8,
+   "script": [
+    [
+     0,
+     "following"
+    ]
+   ]
+  },
+  {
+   "name": "bh-watching",
+   "look": "cozy",
+   "scale": 3.2,
+   "seed": 48,
+   "preroll": 2.5,
+   "duration": 5.8,
+   "script": [
+    [
+     0,
+     "watching"
+    ]
+   ]
+  },
+  {
+   "name": "bh-sleeping",
+   "look": "cozy",
+   "scale": 3.2,
+   "seed": 48,
+   "preroll": 9,
+   "duration": 5.8,
+   "script": [
+    [
+     0,
+     "sleeping"
+    ]
+   ]
+  },
+  {
+   "name": "bh-happy",
+   "look": "cozy",
+   "scale": 3.2,
+   "seed": 45,
+   "preroll": 1.6,
+   "duration": 5.8,
+   "script": [
+    [
+     0,
+     "happy"
+    ]
+   ]
+  },
+  {
+   "name": "bh-curious",
+   "look": "cozy",
+   "scale": 3.2,
+   "seed": 47,
+   "preroll": 2.2,
+   "duration": 5.8,
+   "script": [
+    [
+     0,
+     "curious"
+    ]
+   ]
+  },
+  {
+   "name": "wd-work",
+   "look": "cozy",
+   "scale": 8,
+   "seed": 73,
+   "preroll": 2,
+   "duration": 4.6,
+   "script": [
+    [
+     0,
+     "working"
+    ]
+   ]
+  },
+  {
+   "name": "wd-turn",
+   "look": "cozy",
+   "scale": 8,
+   "seed": 74,
+   "preroll": 0.2,
+   "duration": 4.8,
+   "script": [
+    [
+     0,
+     "yourTurn"
+    ]
+   ]
+  },
+  {
+   "name": "wd-needs",
+   "look": "cozy",
+   "scale": 8,
+   "seed": 75,
+   "preroll": 0.2,
+   "duration": 3.8,
+   "script": [
+    [
+     0,
+     "needsYou"
+    ]
+   ]
+  },
+  {
+   "name": "needs",
+   "look": "cozy",
+   "scale": 5.6,
+   "seed": 54,
+   "preroll": 0.2,
+   "duration": 4,
+   "script": [
+    [
+     0,
+     "needsYou"
+    ]
+   ]
+  },
+  {
+   "name": "click",
+   "look": "cozy",
+   "scale": 4.8,
+   "seed": 14,
+   "preroll": 2,
+   "duration": 3.2,
+   "script": [
+    [
+     0,
+     "needsYou"
+    ],
+    [
+     1.75,
+     "working"
+    ]
+   ],
+   "pokes": [
+    1.37
+   ]
+  },
+  {
+   "name": "back",
+   "look": "cozy",
+   "scale": 4.8,
+   "seed": 52,
+   "preroll": 2,
+   "duration": 9.6,
+   "script": [
+    [
+     0,
+     "working"
+    ],
+    [
+     5.3,
+     "yourTurn"
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "look": "cozy",
+   "scale": 4.8,
+   "seed": 31,
+   "preroll": 1,
+   "duration": 7.4,
+   "script": [
+    [
+     0,
+     "happy"
+    ],
+    [
+     3.4,
+     "idle"
+    ]
+   ]
+  },
+  {
+   "name": "pk-cloud",
+   "look": "cloud",
+   "scale": 4,
+   "seed": 21,
+   "preroll": 2.3,
+   "duration": 4.2,
+   "script": [
+    [
+     0,
+     "idle"
+    ],
+    [
+     0.8,
+     "happy"
+    ]
+   ]
+  },
+  {
+   "name": "pk-pixel",
+   "look": "pixel",
+   "scale": 4,
+   "seed": 22,
+   "preroll": 3.1,
+   "duration": 4.2,
+   "script": [
+    [
+     0,
+     "idle"
+    ],
+    [
+     0.8,
+     "happy"
+    ]
+   ]
+  },
+  {
+   "name": "pk-robo",
+   "look": "robo",
+   "scale": 4,
+   "seed": 23,
+   "preroll": 2.7,
+   "duration": 4.2,
+   "script": [
+    [
+     0,
+     "idle"
+    ],
+    [
+     0.8,
+     "happy"
+    ]
+   ]
+  },
+  {
+   "name": "pk-cozy",
+   "look": "cozy",
+   "scale": 4,
+   "seed": 24,
+   "preroll": 3.6,
+   "duration": 4.2,
+   "script": [
+    [
+     0,
+     "idle"
+    ],
+    [
+     0.8,
+     "happy"
+    ]
+   ]
+  }
+ ],
+ "faces": {
+  "look": "cozy",
+  "scale": 4
+ },
+ "bubbles": [
+  {
+   "name": "five",
+   "scale": 4,
+   "scheme": "light",
+   "before": [
+    [
+     "website",
+     "busy"
+    ],
+    [
+     "api",
+     "busy"
+    ],
+    [
+     "mobile",
+     "busy"
+    ],
+    [
+     "docs",
+     "idle",
+     "",
+     "cli",
+     "7200"
+    ],
+    [
+     "scripts",
+     "idle",
+     "",
+     "claude-vscode",
+     "1500"
+    ]
+   ],
+   "after": [
+    [
+     "website",
+     "busy"
+    ],
+    [
+     "api",
+     "busy"
+    ],
+    [
+     "mobile",
+     "busy"
+    ],
+    [
+     "docs",
+     "idle",
+     "",
+     "cli",
+     "7200"
+    ],
+    [
+     "scripts",
+     "idle",
+     "",
+     "claude-vscode",
+     "1500"
+    ]
+   ]
+  },
+  {
+   "name": "needs",
+   "scale": 4,
+   "scheme": "light",
+   "before": [
+    [
+     "website",
+     "idle",
+     "",
+     "claude-vscode",
+     "1500"
+    ],
+    [
+     "api",
+     "busy"
+    ],
+    [
+     "docs",
+     "idle",
+     "",
+     "cli",
+     "7200"
+    ]
+   ],
+   "after": [
+    [
+     "website",
+     "idle",
+     "",
+     "claude-vscode",
+     "1500"
+    ],
+    [
+     "api",
+     "waiting",
+     "Bash(npm test)"
+    ],
+    [
+     "docs",
+     "idle",
+     "",
+     "cli",
+     "7200"
+    ]
+   ]
+  }
+ ]
+}

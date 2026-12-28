@@ -4,14 +4,15 @@
  "height": 1080,
  "fps": 30,
  "bpm": 120,
- "duration": 60.5,
+ "duration": 68,
  "music": {
   "drive": true,
   "drama": true,
-  "break_at": 46.5,
+  "energy": true,
+  "break_at": 52,
   "bpm": 120,
-  "open_at": 15.5,
-  "close_at": 51.9,
+  "open_at": 17.5,
+  "close_at": 58.4,
   "file": "launch4-bed.wav"
  },
  "scenes": [
@@ -36,190 +37,190 @@
   {
    "id": "s4",
    "start": 7.5,
-   "dur": 3,
-   "beats": 6
+   "dur": 4,
+   "beats": 8
   },
   {
    "id": "s5",
-   "start": 10.5,
-   "dur": 3.5,
-   "beats": 7
+   "start": 11.5,
+   "dur": 4.5,
+   "beats": 9
   },
   {
    "id": "s6",
-   "start": 14,
+   "start": 16,
    "dur": 1.5,
    "beats": 3
   },
   {
    "id": "s7",
-   "start": 15.5,
+   "start": 17.5,
    "dur": 3,
    "beats": 6
   },
   {
    "id": "s8",
-   "start": 18.5,
+   "start": 20.5,
    "dur": 4,
    "beats": 8
   },
   {
    "id": "s9",
-   "start": 22.5,
+   "start": 24.5,
    "dur": 4,
    "beats": 8
   },
   {
    "id": "x1",
-   "start": 26.5,
-   "dur": 2.5,
-   "beats": 5
+   "start": 28.5,
+   "dur": 3,
+   "beats": 6
   },
   {
    "id": "x2",
-   "start": 29,
-   "dur": 2.5,
-   "beats": 5
+   "start": 31.5,
+   "dur": 3,
+   "beats": 6
   },
   {
    "id": "x3",
-   "start": 31.5,
-   "dur": 2.5,
-   "beats": 5
+   "start": 34.5,
+   "dur": 3,
+   "beats": 6
   },
   {
    "id": "x4",
-   "start": 34,
-   "dur": 2.5,
-   "beats": 5
+   "start": 37.5,
+   "dur": 3,
+   "beats": 6
   },
   {
    "id": "x5",
-   "start": 36.5,
-   "dur": 2.5,
-   "beats": 5
+   "start": 40.5,
+   "dur": 3,
+   "beats": 6
   },
   {
    "id": "s10",
-   "start": 39,
-   "dur": 4,
-   "beats": 8
+   "start": 43.5,
+   "dur": 4.5,
+   "beats": 9
   },
   {
    "id": "s11",
-   "start": 43,
-   "dur": 3.5,
-   "beats": 7
-  },
-  {
-   "id": "s12",
-   "start": 46.5,
+   "start": 48,
    "dur": 4,
    "beats": 8
   },
   {
+   "id": "s12",
+   "start": 52,
+   "dur": 5,
+   "beats": 10
+  },
+  {
    "id": "s13",
-   "start": 50.5,
-   "dur": 10,
-   "beats": 20
+   "start": 57,
+   "dur": 11,
+   "beats": 22
   }
  ],
  "vo": [
   {
    "id": "v1",
    "at": 0.4,
-   "duration": 2.475,
-   "text": "Claude Code can run a whole task on its own."
+   "duration": 3.1,
+   "text": "Claude Code can run a whole task. On its own."
   },
   {
    "id": "v2",
    "at": 4.8,
-   "duration": 2.325,
-   "text": "So you hand it one, and get on with your day."
+   "duration": 2.595,
+   "text": "So you hand it one... and get on with your day."
   },
   {
    "id": "v3",
    "at": 7.7,
-   "duration": 2.645,
-   "text": "Soon you have three, four, five sessions running."
+   "duration": 3.544,
+   "text": "Soon, you have three. Four. Five sessions running."
   },
   {
    "id": "v4",
-   "at": 10.8,
-   "duration": 2.731,
-   "text": "And somewhere in there, one of them is waiting for you."
+   "at": 11.8,
+   "duration": 4.456,
+   "text": "And somewhere in there... one of them is waiting. For you."
   },
   {
    "id": "v5",
-   "at": 16,
-   "duration": 1.28,
+   "at": 18,
+   "duration": 1.429,
    "text": "Meet Vertex Buddy."
   },
   {
    "id": "v6",
-   "at": 18.7,
-   "duration": 3.669,
-   "text": "It floats above every app on your Mac, and keeps an eye on all of them."
+   "at": 20.7,
+   "duration": 3.74,
+   "text": "It floats above every app on your Mac. And it watches all of them."
   },
   {
    "id": "v7",
-   "at": 22.7,
-   "duration": 2.987,
-   "text": "It shows you who's working, who's finished, and who needs you."
+   "at": 24.7,
+   "duration": 3.491,
+   "text": "Who's working. Who's finished. And who needs you."
   },
   {
    "id": "x1",
-   "at": 26.8,
-   "duration": 1.621,
+   "at": 28.8,
+   "duration": 2.184,
    "text": "No sessions? It sleeps."
   },
   {
    "id": "x2",
-   "at": 29.3,
-   "duration": 1.92,
-   "text": "Sessions open: it looks around."
+   "at": 31.8,
+   "duration": 2.399,
+   "text": "Sessions open? It looks around."
   },
   {
    "id": "x3",
-   "at": 31.8,
-   "duration": 1.877,
-   "text": "Claude's working: it types along."
+   "at": 34.8,
+   "duration": 2.356,
+   "text": "Claude's working? It types along."
   },
   {
    "id": "x4",
-   "at": 34.3,
-   "duration": 2.325,
-   "text": "One finishes: it smiles and waves."
+   "at": 37.8,
+   "duration": 2.655,
+   "text": "One finishes? It smiles, and waves."
   },
   {
    "id": "x5",
-   "at": 36.8,
-   "duration": 2.133,
-   "text": "One needs you: it hops and chimes."
+   "at": 40.8,
+   "duration": 2.548,
+   "text": "One needs you? It hops. It chimes."
   },
   {
    "id": "v8",
-   "at": 39.3,
-   "duration": 3.008,
-   "text": "Hover to see every session. Click to jump straight in."
+   "at": 43.8,
+   "duration": 4.072,
+   "text": "Hover, to see every session. Click... to jump straight in."
   },
   {
    "id": "v9",
-   "at": 43.25,
-   "duration": 2.901,
-   "text": "Four characters, nine behaviours, twelve faces."
+   "at": 48.25,
+   "duration": 3.771,
+   "text": "Four characters. Nine behaviours. Twelve faces."
   },
   {
    "id": "v10",
-   "at": 46.8,
-   "duration": 3.435,
+   "at": 52.3,
+   "duration": 4.48,
    "text": "No hooks. No settings to change. Nothing leaves your Mac."
   },
   {
    "id": "v11",
-   "at": 52.45,
-   "duration": 2.645,
-   "text": "Claude does the work. Vertex keeps you in the loop."
+   "at": 58.95,
+   "duration": 4.143,
+   "text": "Claude does the work. Vertex... keeps you in the loop."
   }
  ],
  "sfx": [
@@ -314,11 +315,6 @@
    "volume": 0.3
   },
   {
-   "t": 8.1,
-   "sound": "riser.mp3",
-   "volume": 0.2
-  },
-  {
    "t": 8.28,
    "sound": "pop.mp3",
    "volume": 0.3
@@ -339,153 +335,138 @@
    "volume": 0.42
   },
   {
-   "t": 10.45,
+   "t": 10.1,
+   "sound": "riser.mp3",
+   "volume": 0.2
+  },
+  {
+   "t": 11.45,
    "sound": "whoosh.mp3",
    "volume": 0.4
   },
   {
-   "t": 10.85,
+   "t": 11.85,
    "sound": "key-press.mp3",
    "volume": 0.22
   },
   {
-   "t": 11.17,
+   "t": 12.17,
    "sound": "key-press.mp3",
    "volume": 0.22
   },
   {
-   "t": 11.5,
+   "t": 13.5,
    "sound": "riser.mp3",
    "volume": 0.34
   },
   {
-   "t": 12.1,
+   "t": 14.1,
    "sound": "impact-bass-1.mp3",
    "volume": 0.6
   },
   {
-   "t": 15.9,
+   "t": 17.9,
    "sound": "impact-bass-1.mp3",
    "volume": 0.55
   },
   {
-   "t": 15.92,
+   "t": 17.92,
    "sound": "pop.mp3",
    "volume": 0.65
   },
   {
-   "t": 16.05,
+   "t": 18.05,
    "sound": "key-press.mp3",
    "volume": 0.22
   },
   {
-   "t": 16.37,
+   "t": 18.37,
    "sound": "key-press.mp3",
    "volume": 0.22
   },
   {
-   "t": 18.45,
+   "t": 20.45,
    "sound": "whoosh-short.mp3",
    "volume": 0.4
   },
   {
-   "t": 18.6,
+   "t": 20.6,
    "sound": "pop.mp3",
    "volume": 0.4
   },
   {
-   "t": 18.8,
+   "t": 20.8,
    "sound": "key-press.mp3",
    "volume": 0.22
   },
   {
-   "t": 19.12,
+   "t": 21.12,
    "sound": "key-press.mp3",
    "volume": 0.22
   },
   {
-   "t": 19.44,
+   "t": 21.44,
    "sound": "key-press.mp3",
    "volume": 0.22
   },
   {
-   "t": 23.05,
+   "t": 25.05,
    "sound": "whoosh-short.mp3",
    "volume": 0.4
   },
   {
-   "t": 23.3,
+   "t": 25.3,
    "sound": "pop.mp3",
    "volume": 0.4
   },
   {
-   "t": 23.9,
+   "t": 25.9,
    "sound": "whoosh.mp3",
    "volume": 0.4
   },
   {
-   "t": 24.15,
+   "t": 26.15,
    "sound": "pop.mp3",
    "volume": 0.4
   },
   {
-   "t": 24.75,
+   "t": 26.75,
    "sound": "whoosh-short.mp3",
    "volume": 0.4
   },
   {
-   "t": 24.75,
+   "t": 26.75,
    "sound": "impact-bass-1.mp3",
    "volume": 0.36
   },
   {
-   "t": 25,
+   "t": 27,
    "sound": "pop.mp3",
    "volume": 0.4
   },
   {
-   "t": 26.46,
+   "t": 28.46,
    "sound": "whoosh-short.mp3",
    "volume": 0.45
   },
   {
-   "t": 26.62,
+   "t": 28.62,
    "sound": "pop.mp3",
    "volume": 0.4
   },
   {
-   "t": 26.9,
+   "t": 28.9,
    "sound": "key-press.mp3",
    "volume": 0.22
   },
   {
-   "t": 27.22,
-   "sound": "key-press.mp3",
-   "volume": 0.22
-  },
-  {
-   "t": 28.96,
-   "sound": "whoosh.mp3",
-   "volume": 0.45
-  },
-  {
-   "t": 29.12,
-   "sound": "pop.mp3",
-   "volume": 0.4
-  },
-  {
-   "t": 29.4,
-   "sound": "key-press.mp3",
-   "volume": 0.22
-  },
-  {
-   "t": 29.72,
+   "t": 29.22,
    "sound": "key-press.mp3",
    "volume": 0.22
   },
   {
    "t": 31.46,
-   "sound": "whoosh-short.mp3",
+   "sound": "whoosh.mp3",
    "volume": 0.45
   },
   {
@@ -504,172 +485,192 @@
    "volume": 0.22
   },
   {
-   "t": 33.96,
-   "sound": "whoosh.mp3",
-   "volume": 0.45
-  },
-  {
-   "t": 34.12,
-   "sound": "pop.mp3",
-   "volume": 0.4
-  },
-  {
-   "t": 34.4,
-   "sound": "key-press.mp3",
-   "volume": 0.22
-  },
-  {
-   "t": 34.72,
-   "sound": "key-press.mp3",
-   "volume": 0.22
-  },
-  {
-   "t": 36.46,
+   "t": 34.46,
    "sound": "whoosh-short.mp3",
    "volume": 0.45
   },
   {
-   "t": 36.5,
+   "t": 34.62,
+   "sound": "pop.mp3",
+   "volume": 0.4
+  },
+  {
+   "t": 34.9,
+   "sound": "key-press.mp3",
+   "volume": 0.22
+  },
+  {
+   "t": 35.22,
+   "sound": "key-press.mp3",
+   "volume": 0.22
+  },
+  {
+   "t": 37.46,
+   "sound": "whoosh.mp3",
+   "volume": 0.45
+  },
+  {
+   "t": 37.62,
+   "sound": "pop.mp3",
+   "volume": 0.4
+  },
+  {
+   "t": 37.9,
+   "sound": "key-press.mp3",
+   "volume": 0.22
+  },
+  {
+   "t": 38.22,
+   "sound": "key-press.mp3",
+   "volume": 0.22
+  },
+  {
+   "t": 40.46,
+   "sound": "whoosh-short.mp3",
+   "volume": 0.45
+  },
+  {
+   "t": 40.5,
    "sound": "impact-bass-1.mp3",
    "volume": 0.4
   },
   {
-   "t": 36.62,
+   "t": 40.62,
    "sound": "pop.mp3",
    "volume": 0.4
   },
   {
-   "t": 36.9,
+   "t": 40.9,
    "sound": "key-press.mp3",
    "volume": 0.22
   },
   {
-   "t": 37.22,
+   "t": 41.22,
    "sound": "key-press.mp3",
    "volume": 0.22
   },
   {
-   "t": 38.95,
+   "t": 43.45,
    "sound": "whoosh.mp3",
    "volume": 0.4
   },
   {
-   "t": 39.2,
+   "t": 43.7,
    "sound": "pop.mp3",
    "volume": 0.45
   },
   {
-   "t": 39.25,
+   "t": 43.75,
    "sound": "key-press.mp3",
    "volume": 0.22
   },
   {
-   "t": 39.57,
+   "t": 44.07,
    "sound": "key-press.mp3",
    "volume": 0.22
   },
   {
-   "t": 41.6,
+   "t": 46.1,
    "sound": "click-soft.mp3",
    "volume": 0.85
   },
   {
-   "t": 42.95,
+   "t": 47.95,
    "sound": "whoosh-short.mp3",
    "volume": 0.4
   },
   {
-   "t": 43.3,
+   "t": 48.3,
    "sound": "pop.mp3",
    "volume": 0.42
   },
   {
-   "t": 44.2,
+   "t": 49.2,
    "sound": "pop.mp3",
    "volume": 0.42
   },
   {
-   "t": 45.1,
+   "t": 50.1,
    "sound": "pop.mp3",
    "volume": 0.42
   },
   {
-   "t": 46.45,
+   "t": 51.95,
    "sound": "whoosh.mp3",
    "volume": 0.4
   },
   {
-   "t": 46.8,
+   "t": 52.3,
    "sound": "key-press.mp3",
    "volume": 0.26
   },
   {
-   "t": 47.12,
+   "t": 52.62,
    "sound": "key-press.mp3",
    "volume": 0.26
   },
   {
-   "t": 47.75,
+   "t": 53.55,
    "sound": "key-press.mp3",
    "volume": 0.26
   },
   {
-   "t": 47.9,
+   "t": 53.87,
+   "sound": "key-press.mp3",
+   "volume": 0.26
+  },
+  {
+   "t": 54.4,
    "sound": "riser.mp3",
    "volume": 0.3
   },
   {
-   "t": 48.07,
+   "t": 55.45,
    "sound": "key-press.mp3",
    "volume": 0.26
   },
   {
-   "t": 48.9,
+   "t": 55.77,
    "sound": "key-press.mp3",
    "volume": 0.26
   },
   {
-   "t": 49.22,
-   "sound": "key-press.mp3",
-   "volume": 0.26
-  },
-  {
-   "t": 50.45,
+   "t": 56.95,
    "sound": "whoosh-short.mp3",
    "volume": 0.4
   },
   {
-   "t": 51.88,
+   "t": 58.38,
    "sound": "impact-bass-1.mp3",
    "volume": 0.7
   },
   {
-   "t": 51.9,
+   "t": 58.4,
    "sound": "pop.mp3",
    "volume": 0.6
   },
   {
-   "t": 52.4,
+   "t": 58.9,
    "sound": "key-press.mp3",
    "volume": 0.22
   },
   {
-   "t": 52.72,
+   "t": 59.22,
    "sound": "key-press.mp3",
    "volume": 0.22
   },
   {
-   "t": 53.4,
+   "t": 60.9,
    "sound": "key-press.mp3",
    "volume": 0.22
   },
   {
-   "t": 53.72,
+   "t": 61.22,
    "sound": "key-press.mp3",
    "volume": 0.22
   },
   {
-   "t": 54.04,
+   "t": 61.54,
    "sound": "key-press.mp3",
    "volume": 0.22
   }

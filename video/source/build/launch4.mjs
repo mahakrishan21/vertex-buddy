@@ -109,7 +109,7 @@ add('s3', 6, INK, (T0, D) => {
 });
 
 // 4. white: pictures set inside the sentence. Three sessions, four, five
-add('s4', 6, PAPER, (T0, D) => {
+add('s4', 8, PAPER, (T0, D) => {
   const a = typeOn('s4-a', 'Soon you have', 0.1, { cps: 30, hold: 0 }), b = typeOn('s4-b', 'sessions running', 1.7, { cps: 30, hold: 1 });
   const pics = ['code', 'keys', 'desk2', 'desk', 'coffee'], at = [0.6, 0.78, 0.96, 1.3, 1.62];
   const body = `<div class="t row" style="left:120px;top:330px;font-size:132px">${a.html}</div><div class="row" style="position:absolute;left:124px;top:500px;z-index:20">${pics.map((p, i) => `<span class="inl" id="s4-p${i}"><img src="assets/stock/${p}.jpg" alt=""><i></i></span>`).join('')}</div><div class="t" style="left:120px;top:640px;font-size:132px">${b.html}</div>`;
@@ -119,15 +119,15 @@ add('s4', 6, PAPER, (T0, D) => {
 });
 
 // 5. black: cards adrift. One of them is waiting
-add('s5', 7, INK, (T0, D) => {
-  const a = typeOn('s5-a', 'one of them', 0.35, { cps: 26, cur: '#FFFFFF', hold: 0 }), b = typeOn('s5-b', 'is waiting.', 1.65, { cps: 22, cur: MOOD.needsYou, hold: 1.4 });
+add('s5', 9, INK, (T0, D) => {
+  const a = typeOn('s5-a', 'one of them', 0.35, { cps: 26, cur: '#FFFFFF', hold: 0 }), b = typeOn('s5-b', 'is waiting.', 2.65, { cps: 22, cur: MOOD.needsYou, hold: 1.4 });
   const POS = [[1010, 70], [1420, 30], [900, 330], [1500, 300], [1090, 600], [1480, 620], [760, 820], [1250, 880], [1700, 880]], NAMES = ['website', 'docs', 'blog', 'api', 'app', 'tests', 'cli', 'site', 'shop'], PICK = 3;
   const body = POS.map(([x, y], i) => `<div class="sc" id="s5-c${i}" data-layout-ignore style="left:${x}px;top:${y}px"><b>${NAMES[i]}</b><i id="s5-d${i}" style="background:${MOOD.working}"></i>${strokes(20 + i, 5).map((s, k) => `<u style="top:${70 + k * 27}px;width:${Math.round(s.w * 0.5)}px"></u>`).join('')}</div>`).join('') +
     `<div class="rg" id="s5-rg" style="left:1640px;top:216px;width:220px;height:220px" data-layout-ignore></div><div class="t" style="left:120px;top:380px;font-size:150px;color:#FFFFFF">${a.html}</div><div class="t" style="left:120px;top:548px;font-size:150px;color:${MOOD.needsYou}">${b.html}</div>`;
   let js = a.js + b.js + POS.map((p, i) => `tl.fromTo("#s5-c${i}", { y: ${i % 2 ? 70 : -60} }, { y: ${i % 2 ? -50 : 60}, duration: ${D}, ease: "none" }, 0);\n`).join('');
-  js += `tl.set("#s5-d${PICK}", { backgroundColor: "${MOOD.needsYou}" }, 1.6);\n` + POS.map((p, i) => i === PICK ? `tl.to("#s5-c${i}", { scale: 1.5, zIndex: 9, duration: 0.3, ease: "back.out(1.6)" }, 1.6);\n` : `tl.to("#s5-c${i}", { opacity: 0.22, duration: 0.3 }, 1.6);\n`).join('');
-  js += `gsap.set("#s5-rg", { opacity: 0, scale: 0.2 });\n` + [1.6, 2.4].map(t => `tl.fromTo("#s5-rg", { opacity: 0.9, scale: 0.2 }, { opacity: 0, scale: 1.6, duration: 0.8, ease: "power2.out", immediateRender: false }, ${t});\n`).join('') + hit('s5', 1.6, 14, 0.4);
-  ticks(T0, 0.35, 0.8); snd(T0 - 0.05, 'whooshB', 0.4); snd(T0 + 1.6, 'impact', 0.6); snd(T0 + 1.6 - 4.0, 'riser', 0.2); speak(T0 + 0.3, 'v4');
+  js += `tl.set("#s5-d${PICK}", { backgroundColor: "${MOOD.needsYou}" }, 2.6);\n` + POS.map((p, i) => i === PICK ? `tl.to("#s5-c${i}", { scale: 1.5, zIndex: 9, duration: 0.3, ease: "back.out(1.6)" }, 2.6);\n` : `tl.to("#s5-c${i}", { opacity: 0.22, duration: 0.3 }, 2.6);\n`).join('');
+  js += `gsap.set("#s5-rg", { opacity: 0, scale: 0.2 });\n` + [2.6, 3.4].map(t => `tl.fromTo("#s5-rg", { opacity: 0.9, scale: 0.2 }, { opacity: 0, scale: 1.6, duration: 0.8, ease: "power2.out", immediateRender: false }, ${t});\n`).join('') + hit('s5', 2.6, 14, 0.4);
+  ticks(T0, 0.35, 0.8); snd(T0 - 0.05, 'whooshB', 0.4); snd(T0 + 2.6, 'impact', 0.6); snd(T0 + 2.6 - 4.0, 'riser', 0.2); speak(T0 + 0.3, 'v4');
   return { body, js };
 });
 
@@ -171,7 +171,7 @@ add('s9', 8, INK, (T0, D) => {
 // 9b. how it acts for each session, close up: the app's own behaviour for each state
 const STATES = [['x1', 'asleep', 'st-sleep', 'no sessions', 'it sleeps.', 0], ['x2', 'idle', 'st-look', 'website · Idle', 'it looks around.', 1], ['x3', 'working', 'st-work', 'api · Working…', 'it types along.', 0],
   ['x4', 'done', 'st-turn', 'website · Finished, your turn', 'it smiles and waves.', 1], ['x5', 'needsYou', 'st-needs', 'api · Needs you: Bash(npm test)', 'it hops and chimes.', 0]];
-STATES.forEach(([id, mood, tk, rowText, lineText, left], n) => add(id, 5, PAPER, (T0, D) => {
+STATES.forEach(([id, mood, tk, rowText, lineText, left], n) => add(id, 6, PAPER, (T0, D) => {
   const a = typeOn(id + '-a', lineText, 0.4, { cps: 24, cur: MOOD[mood], hold: 1.2 }), vx = left ? -80 : 790, tx = left ? 1030 : 120;
   const body = `${glow(id + '-g', vx + 600, 640, MOOD[mood])}${buddy(id + '-v', tk, 0, D, vx, 30, 1200, 1088)}<div class="t" style="left:${tx}px;top:250px;font-size:40px;color:${GREY}">${say(String(n + 1).padStart(2, '0') + ' / 05')}</div>
 <div class="srow mono" id="${id}-r" style="left:${tx}px;top:330px"><i style="background:${MOOD[mood]}"></i>${say(rowText)}</div><div class="t" style="left:${tx}px;top:440px;font-size:${lineText.length > 16 ? 84 : 118}px">${a.html}</div>`;
@@ -181,7 +181,7 @@ STATES.forEach(([id, mood, tk, rowText, lineText, left], n) => add(id, 5, PAPER,
 }));
 
 // 10. white: the real bubble, close. Hover, then click
-add('s10', 8, PAPER, (T0, D) => {
+add('s10', 9, PAPER, (T0, D) => {
   const a = typeOn('s10-a', 'every session', 0.25, { cps: 24, hold: 0.3 }), b = typeOn('s10-b', 'click to jump in', 2.0, { cps: 28, hold: 1 }), CLICK = 2.6;
   const body = `${glow('s10-g', 1260, 900, MOOD.needsYou)}${buddy('s10-v', 'demo', 0, D, 900, 590, 720, 652)}
 <div class="bub clip" id="s10-b0" style="left:710px;top:-6px;width:1100px;height:842px" data-start="0.2" data-duration="${r3(D - 0.2)}" data-track-index="2" data-layout-allow-occlusion><img id="s10-bi" src="assets/${FOOT}/bubble-needs.png" alt=""></div>
@@ -195,7 +195,7 @@ add('s10', 8, PAPER, (T0, D) => {
 });
 
 // 11. white: two rows of cards, running opposite ways
-add('s11', 7, PAPER, (T0, D) => {
+add('s11', 8, PAPER, (T0, D) => {
   const CAST = [['cloud', 'Cloud Vertex', '#DDEBFF'], ['pixel', 'Pixel Vertex', '#E6E0FF'], ['robo', 'Robo Vertex', '#D9F3E5'], ['cozy', 'Cozy Vertex', '#FFEFC9']];
   const FACES = ['neutral', 'happy', 'excited', 'curious', 'confused', 'sleepy', 'surprised', 'playful', 'focused', 'worried', 'pondering', 'sneaky'], TINT = ['#D8F7E4', '#DCE9FF'];
   const face = (f, i) => `<div class="pc" style="left:${i * 330}px;background:linear-gradient(160deg, ${TINT[i % 2]} 0%, #FFFFFF 100%)"><img src="assets/${FOOT}/faces/${f}.png" alt=""><span class="mono">${say(f)}</span></div>`;
@@ -209,8 +209,8 @@ add('s11', 7, PAPER, (T0, D) => {
 });
 
 // 12. black: three promises, typed
-add('s12', 8, INK, (T0, D) => {
-  const LINES = [['No hooks.', 0.3], ['No settings to change.', 1.25], ['Nothing leaves your Mac.', 2.4]].map(([t, at], i) => ({ at, ...typeOn('s12-l' + i, t, at, { cps: 30, cur: ACC, hold: i === 2 ? 1.2 : 0.2 }) }));
+add('s12', 10, INK, (T0, D) => {
+  const LINES = [['No hooks.', 0.3], ['No settings to change.', 1.55], ['Nothing leaves your Mac.', 3.45]].map(([t, at], i) => ({ at, ...typeOn('s12-l' + i, t, at, { cps: 30, cur: ACC, hold: i === 2 ? 1.2 : 0.2 }) }));
   const body = `${glow('s12-g', 1500, 720, MOOD.idle, 0.4)}${buddy('s12-v', 'trust', 0, D, 1140, 350, 720, 652)}` + LINES.map((l, i) => `<div class="t" style="left:120px;top:${330 + i * 140}px;font-size:104px;color:#FFFFFF"><span id="s12-d${i}" style="display:inline-block;width:26px;height:26px;border-radius:50%;background:${ACC};margin-right:30px;vertical-align:middle"></span>${l.html}</div>`).join('');
   let js = LINES.map((l, i) => l.js + popIn('#s12-d' + i, l.at, 0.2)).join('') + popIn('#s12-vw', 0.05, 0.7);
   LINES.forEach(l => ticks(T0, l.at, l.at + 0.6, 0.26)); snd(T0 - 0.05, 'whooshB', 0.4); speak(T0 + 0.3, 'v10');
@@ -218,9 +218,9 @@ add('s12', 8, INK, (T0, D) => {
 });
 
 // 13. black: five status lights gather into the mark
-add('s13', 20, INK, (T0, D) => {
+add('s13', 22, INK, (T0, D) => {
   const MEET = 1.4, COLS = [MOOD.asleep, MOOD.idle, MOOD.working, MOOD.done, MOOD.needsYou];
-  const a = typeOn('s13-a', 'Claude does the work.', MEET + 0.5, { cps: 30, cur: ACC, hold: 0 }), b = typeOn('s13-b', 'Vertex keeps you in the loop.', MEET + 1.5, { cps: 30, cur: ACC, hold: 0.6 });
+  const a = typeOn('s13-a', 'Claude does the work.', MEET + 0.5, { cps: 30, cur: ACC, hold: 0 }), b = typeOn('s13-b', 'Vertex keeps you in the loop.', MEET + 2.5, { cps: 30, cur: ACC, hold: 0.6 });
   const body = `<div id="s13-orb" style="position:absolute;left:960px;top:430px;width:0;height:0" data-layout-ignore>${COLS.map((c, i) => `<i class="dot" id="s13-o${i}" style="background:${c}"></i>`).join('')}</div>
 ${glow('s13-g', 960, 470, MOOD.working, 0.8)}${buddy('s13-v', 'end', MEET, r3(D - MEET), 600, 70, 720, 652, { media: 2.2 })}<div class="wm" id="s13-wm">${say('VERTEX BUDDY')}</div>
 <div class="t cl" style="top:862px;font-size:44px;color:rgba(255,255,255,.6)">${a.html}</div><div class="t cl" style="top:916px;font-size:44px;color:#FFFFFF">${b.html}</div>
@@ -228,8 +228,8 @@ ${glow('s13-g', 960, 470, MOOD.working, 0.8)}${buddy('s13-v', 'end', MEET, r3(D 
   let js = COLS.map((c, i) => { const ang = i / 5 * Math.PI * 2; return `gsap.set("#s13-o${i}", { x: ${r3(Math.cos(ang) * 620)}, y: ${r3(Math.sin(ang) * 380)}, scale: 0 });\ntl.to("#s13-o${i}", { scale: 1, duration: 0.25, ease: "back.out(2)" }, ${r3(0.05 + i * 0.08)});\ntl.to("#s13-o${i}", { x: 0, y: 0, duration: ${r3(MEET - 0.3 - i * 0.04)}, ease: "power3.in" }, ${r3(0.3 + i * 0.04)});\ntl.set("#s13-o${i}", { opacity: 0 }, ${MEET});\n`; }).join('');
   js += `tl.to("#s13-orb", { rotation: 300, duration: ${MEET}, ease: "power2.in" }, 0);\ngsap.set("#s13-g", { opacity: 0, scale: 0.2 });\ntl.to("#s13-g", { opacity: 0.8, scale: 1, duration: 0.5, ease: "power3.out" }, ${MEET});\n`;
   js += `gsap.set("#s13-vw", { scale: 0.3, opacity: 0, transformOrigin: "50% 80%" });\ntl.set("#s13-vw", { opacity: 1 }, ${MEET});\ntl.to("#s13-vw", { scale: 1, duration: 0.45, ease: "back.out(1.6)" }, ${MEET});\n` + hit('s13', MEET, 16, 0.5);
-  js += `gsap.set("#s13-wm", { opacity: 0, scaleX: 1.6 });\ntl.to("#s13-wm", { opacity: 1, scaleX: 1, duration: 0.6, ease: "power3.out" }, ${MEET + 0.15});\n` + a.js + b.js + `gsap.set("#s13-u", { opacity: 0 });\ntl.set("#s13-u", { opacity: 1 }, ${MEET + 2.7});\ntl.fromTo("#s13-u", { y: 26 }, { y: 0, duration: 0.24, ease: "power4.out", immediateRender: false }, ${MEET + 2.7});\n`;
-  snd(T0 - 0.05, 'whooshA', 0.4); snd(T0 + MEET - 4.0, 'riser', 0.3); snd(T0 + MEET - 0.02, 'impact', 0.7); snd(T0 + MEET, 'pop', 0.6); ticks(T0, MEET + 0.5, MEET + 1.1); ticks(T0, MEET + 1.5, MEET + 2.3); speak(T0 + MEET + 0.55, 'v11');
+  js += `gsap.set("#s13-wm", { opacity: 0, scaleX: 1.6 });\ntl.to("#s13-wm", { opacity: 1, scaleX: 1, duration: 0.6, ease: "power3.out" }, ${MEET + 0.15});\n` + a.js + b.js + `gsap.set("#s13-u", { opacity: 0 });\ntl.set("#s13-u", { opacity: 1 }, ${MEET + 4.3});\ntl.fromTo("#s13-u", { y: 26 }, { y: 0, duration: 0.24, ease: "power4.out", immediateRender: false }, ${MEET + 4.3});\n`;
+  snd(T0 - 0.05, 'whooshA', 0.4); snd(T0 + MEET - 4.0, 'riser', 0.3); snd(T0 + MEET - 0.02, 'impact', 0.7); snd(T0 + MEET, 'pop', 0.6); ticks(T0, MEET + 0.5, MEET + 1.1); ticks(T0, MEET + 2.5, MEET + 3.3); speak(T0 + MEET + 0.55, 'v11');
   return { body, js, card: r3(T0 + MEET) };
 });
 
@@ -255,7 +255,7 @@ const fx = sfx.map((e, i) => { const [f, d, m] = SFX[e.key]; return `      <audi
 vo.sort((a, b) => a.at - b.at);
 for (let i = 1; i < vo.length; i++) if (vo[i].at < vo[i - 1].at + vo[i - 1].duration + 0.05) throw new Error(`narration ${vo[i].id} starts before ${vo[i - 1].id} has finished`);
 const voice = vo.map(v => `      <audio id="vo-${v.id}" class="clip" src="assets/audio/voice/${v.id}.wav" data-start="${v.at}" data-duration="${v.duration}" data-volume="${VOICE}" data-track-index="11" data-timeline-role="voice"></audio>`).join('\n');
-const music = MUSIC ? `      <audio id="music-bed" class="clip" src="assets/audio/music/${path.basename(MUSIC)}" data-start="0" data-duration="${DUR}" data-volume="0.3" data-track-index="10" data-timeline-role="music"></audio>\n` : '';
+const music = MUSIC ? `      <audio id="music-bed" class="clip" src="assets/audio/music/${path.basename(MUSIC)}" data-start="0" data-duration="${DUR}" data-volume="0.34" data-track-index="10" data-timeline-role="music"></audio>\n` : '';
 fs.writeFileSync(path.join(OUT, 'index.html'), `<!doctype html>
 <html lang="en" data-resolution="landscape">
   <head>
@@ -287,7 +287,7 @@ put('hyperframes.json', J({ $schema: 'https://hyperframes.heygen.com/schema/hype
 put('meta.json', J({ id: P, name: 'vertex-buddy-launch-v4', createdAt: '2026-11-22T00:00:00.000Z' }, null, 2) + '\n');
 put('package.json', J({ name: P, private: true, type: 'module' }, null, 2) + '\n');
 fs.writeFileSync(path.join(VIDEO, `storyboard/timeline-${P}.json`), J({ film: 'Vertex Buddy launch film, version 4', width: W, height: H, fps: 30, bpm: BPM, duration: DUR,
-  music: { drive: true, drama: true, break_at: scenes.find(s => s.id === 's12').start, bpm: BPM, open_at: scenes.find(s => s.id === 's7').start, close_at: scenes.find(s => s.id === 's13').card, file: MUSIC ? path.basename(MUSIC) : null },
+  music: { drive: true, drama: true, energy: true, break_at: scenes.find(s => s.id === 's12').start, bpm: BPM, open_at: scenes.find(s => s.id === 's7').start, close_at: scenes.find(s => s.id === 's13').card, file: MUSIC ? path.basename(MUSIC) : null },
   scenes: scenes.map(s => ({ id: s.id, start: s.start, dur: s.dur, beats: s.beats })), vo: vo.map(v => ({ ...v, text: VO.find(l => l.id === v.id).text })), sfx: sfx.map(e => ({ t: e.t, sound: SFX[e.key][0], volume: e.vol })), words: copy }, null, 1));
 console.log(`${P}: ${scenes.length} shots | ${DUR} s | narration ${vo.length} lines | sfx ${sfx.length} | music ${MUSIC ? path.basename(MUSIC) : 'none yet'}`);
 console.log('  ' + scenes.map(s => `${s.id}@${s.start}`).join(' '));

@@ -426,6 +426,76 @@
      "needsYou"
     ]
    ]
+  },
+  {
+   "name": "px-idle",
+   "look": "pixel",
+   "scale": 5.6,
+   "seed": 81,
+   "preroll": 2,
+   "duration": 8.4,
+   "script": [
+    [
+     0,
+     "idle"
+    ]
+   ]
+  },
+  {
+   "name": "px-work",
+   "look": "pixel",
+   "scale": 5.6,
+   "seed": 82,
+   "preroll": 2,
+   "duration": 5.6,
+   "script": [
+    [
+     0,
+     "working"
+    ]
+   ]
+  },
+  {
+   "name": "px-turn",
+   "look": "pixel",
+   "scale": 5.6,
+   "seed": 83,
+   "preroll": 0.2,
+   "duration": 8.4,
+   "script": [
+    [
+     0,
+     "yourTurn"
+    ]
+   ]
+  },
+  {
+   "name": "px-needs",
+   "look": "pixel",
+   "scale": 5.6,
+   "seed": 84,
+   "preroll": 0.2,
+   "duration": 5.6,
+   "script": [
+    [
+     0,
+     "needsYou"
+    ]
+   ]
+  },
+  {
+   "name": "px-sleep",
+   "look": "pixel",
+   "scale": 5.6,
+   "seed": 85,
+   "preroll": 12,
+   "duration": 4,
+   "script": [
+    [
+     0,
+     "sleeping"
+    ]
+   ]
   }
  ],
  "faces": {

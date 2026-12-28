@@ -1,120 +1,103 @@
 {
  "film": "launch4",
  "voice": "af_heart",
- "speed": 1.02,
- "engine": "Kokoro-82M (local, via hyperframes tts)",
+ "engine": "Kokoro-82M (local, via hyperframes tts), performed phrase by phrase",
  "lines": [
   {
    "id": "v1",
-   "scene": "film",
-   "text": "Claude Code can run a whole task on its own.",
+   "text": "Claude Code can run a whole task. On its own.",
    "file": "assets/audio/voice/launch4/v1.wav",
-   "duration": 2.475
+   "duration": 3.1
   },
   {
    "id": "v2",
-   "scene": "film",
-   "text": "So you hand it one, and get on with your day.",
+   "text": "So you hand it one... and get on with your day.",
    "file": "assets/audio/voice/launch4/v2.wav",
-   "duration": 2.325
+   "duration": 2.595
   },
   {
    "id": "v3",
-   "scene": "film",
-   "text": "Soon you have three, four, five sessions running.",
+   "text": "Soon, you have three. Four. Five sessions running.",
    "file": "assets/audio/voice/launch4/v3.wav",
-   "duration": 2.645
+   "duration": 3.544
   },
   {
    "id": "v4",
-   "scene": "film",
-   "text": "And somewhere in there, one of them is waiting for you.",
+   "text": "And somewhere in there... one of them is waiting. For you.",
    "file": "assets/audio/voice/launch4/v4.wav",
-   "duration": 2.731
+   "duration": 4.456
   },
   {
    "id": "v5",
-   "scene": "film",
    "text": "Meet Vertex Buddy.",
    "file": "assets/audio/voice/launch4/v5.wav",
-   "duration": 1.28
+   "duration": 1.429
   },
   {
    "id": "v6",
-   "scene": "film",
-   "text": "It floats above every app on your Mac, and keeps an eye on all of them.",
+   "text": "It floats above every app on your Mac. And it watches all of them.",
    "file": "assets/audio/voice/launch4/v6.wav",
-   "duration": 3.669
+   "duration": 3.74
   },
   {
    "id": "v7",
-   "scene": "film",
-   "text": "It shows you who's working, who's finished, and who needs you.",
+   "text": "Who's working. Who's finished. And who needs you.",
    "file": "assets/audio/voice/launch4/v7.wav",
-   "duration": 2.987
+   "duration": 3.491
   },
   {
    "id": "x1",
-   "scene": "states",
    "text": "No sessions? It sleeps.",
    "file": "assets/audio/voice/launch4/x1.wav",
-   "duration": 1.621
+   "duration": 2.184
   },
   {
    "id": "x2",
-   "scene": "states",
-   "text": "Sessions open: it looks around.",
+   "text": "Sessions open? It looks around.",
    "file": "assets/audio/voice/launch4/x2.wav",
-   "duration": 1.92
+   "duration": 2.399
   },
   {
    "id": "x3",
-   "scene": "states",
-   "text": "Claude's working: it types along.",
+   "text": "Claude's working? It types along.",
    "file": "assets/audio/voice/launch4/x3.wav",
-   "duration": 1.877
+   "duration": 2.356
   },
   {
    "id": "x4",
-   "scene": "states",
-   "text": "One finishes: it smiles and waves.",
+   "text": "One finishes? It smiles, and waves.",
    "file": "assets/audio/voice/launch4/x4.wav",
-   "duration": 2.325
+   "duration": 2.655
   },
   {
    "id": "x5",
-   "scene": "states",
-   "text": "One needs you: it hops and chimes.",
+   "text": "One needs you? It hops. It chimes.",
    "file": "assets/audio/voice/launch4/x5.wav",
-   "duration": 2.133
+   "duration": 2.548
   },
   {
    "id": "v8",
-   "scene": "film",
-   "text": "Hover to see every session. Click to jump straight in.",
+   "text": "Hover, to see every session. Click... to jump straight in.",
    "file": "assets/audio/voice/launch4/v8.wav",
-   "duration": 3.008
+   "duration": 4.072
   },
   {
    "id": "v9",
-   "scene": "film",
-   "text": "Four characters, nine behaviours, twelve faces.",
+   "text": "Four characters. Nine behaviours. Twelve faces.",
    "file": "assets/audio/voice/launch4/v9.wav",
-   "duration": 2.901
+   "duration": 3.771
   },
   {
    "id": "v10",
-   "scene": "film",
    "text": "No hooks. No settings to change. Nothing leaves your Mac.",
    "file": "assets/audio/voice/launch4/v10.wav",
-   "duration": 3.435
+   "duration": 4.48
   },
   {
    "id": "v11",
-   "scene": "film",
-   "text": "Claude does the work. Vertex keeps you in the loop.",
+   "text": "Claude does the work. Vertex... keeps you in the loop.",
    "file": "assets/audio/voice/launch4/v11.wav",
-   "duration": 2.645
+   "duration": 4.143
   }
  ]
 }

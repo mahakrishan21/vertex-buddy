@@ -1,0 +1,87 @@
+{
+ "voice": "af_heart",
+ "speed": 1.02,
+ "note": "Placeholder narration with a local voice, shared by the four looks.",
+ "lines": [
+  {
+   "id": "q1",
+   "scene": "looks",
+   "text": "Claude Code runs a whole task on its own."
+  },
+  {
+   "id": "q2",
+   "scene": "looks",
+   "text": "So you hand it over, and get on with your day."
+  },
+  {
+   "id": "q3",
+   "scene": "looks",
+   "text": "And then it stops. It needs you."
+  },
+  {
+   "id": "q4",
+   "scene": "looks",
+   "text": "Meet Vertex Buddy."
+  },
+  {
+   "id": "q5",
+   "scene": "looks",
+   "text": "It floats above every app on your Mac."
+  },
+  {
+   "id": "q6",
+   "scene": "looks",
+   "text": "No sessions? It sleeps."
+  },
+  {
+   "id": "q7",
+   "scene": "looks",
+   "text": "Sessions open: it looks around."
+  },
+  {
+   "id": "q8",
+   "scene": "looks",
+   "text": "Claude's working: it types along."
+  },
+  {
+   "id": "q9",
+   "scene": "looks",
+   "text": "One finishes: it smiles and waves."
+  },
+  {
+   "id": "q10",
+   "scene": "looks",
+   "text": "One needs you: it hops and chimes."
+  },
+  {
+   "id": "q11",
+   "scene": "looks",
+   "text": "Hover, and see every session."
+  },
+  {
+   "id": "q12",
+   "scene": "looks",
+   "text": "Click, and you're straight back in."
+  },
+  {
+   "id": "q13",
+   "scene": "looks",
+   "text": "Four characters to choose from."
+  },
+  {
+   "id": "q14",
+   "scene": "looks",
+   "text": "Nine behaviours, twelve faces."
+  },
+  {
+   "id": "q15",
+   "scene": "looks",
+   "text": "No hooks. No settings to change. Nothing leaves your Mac."
+  },
+  {
+   "id": "q16",
+   "scene": "looks",
+   "text": "Claude does the work. Vertex keeps you in the loop."
+  }
+ ]
+}

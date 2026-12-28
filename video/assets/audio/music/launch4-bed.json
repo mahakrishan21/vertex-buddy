@@ -1,12 +1,12 @@
 {
  "file": "assets/audio/music/launch4-bed.wav",
  "format": "launch4",
- "seconds": 62.0,
+ "seconds": 69.5,
  "bpm": 120,
  "key": "D minor, opening to F major",
- "opens_at": 15.5,
+ "opens_at": 17.5,
  "peak_dbfs": -3.51,
- "rms_dbfs": -21.12,
+ "rms_dbfs": -23.72,
  "ducked_under": [
   "v1",
   "v2",

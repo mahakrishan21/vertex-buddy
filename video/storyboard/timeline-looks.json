@@ -1,0 +1,349 @@
+{
+ "film": "Vertex Buddy: four looks, one film",
+ "width": 1920,
+ "height": 1080,
+ "fps": 30,
+ "bpm": 120,
+ "duration": 53.5,
+ "music": {
+  "drive": true,
+  "drama": true,
+  "break_at": 41.5,
+  "bpm": 120,
+  "open_at": 10,
+  "close_at": 46,
+  "file": "looks-bed.wav"
+ },
+ "scenes": [
+  {
+   "id": "k1",
+   "start": 0,
+   "dur": 3.5
+  },
+  {
+   "id": "k2",
+   "start": 3.5,
+   "dur": 3.5
+  },
+  {
+   "id": "k3",
+   "start": 7,
+   "dur": 3
+  },
+  {
+   "id": "k4",
+   "start": 10,
+   "dur": 2.5
+  },
+  {
+   "id": "k5",
+   "start": 12.5,
+   "dur": 3
+  },
+  {
+   "id": "s1",
+   "start": 15.5,
+   "dur": 2.5
+  },
+  {
+   "id": "s2",
+   "start": 18,
+   "dur": 3
+  },
+  {
+   "id": "s3",
+   "start": 21,
+   "dur": 3
+  },
+  {
+   "id": "s4",
+   "start": 24,
+   "dur": 3.5
+  },
+  {
+   "id": "s5",
+   "start": 27.5,
+   "dur": 3
+  },
+  {
+   "id": "h1",
+   "start": 30.5,
+   "dur": 2.5
+  },
+  {
+   "id": "k8",
+   "start": 33,
+   "dur": 2.5
+  },
+  {
+   "id": "k9",
+   "start": 35.5,
+   "dur": 3
+  },
+  {
+   "id": "f1",
+   "start": 38.5,
+   "dur": 3
+  },
+  {
+   "id": "k10",
+   "start": 41.5,
+   "dur": 4.5
+  },
+  {
+   "id": "k11",
+   "start": 46,
+   "dur": 7.5
+  }
+ ],
+ "vo": [
+  {
+   "id": "q1",
+   "at": 0.3,
+   "duration": 2.432,
+   "text": "Claude Code runs a whole task on its own."
+  },
+  {
+   "id": "q2",
+   "at": 3.8,
+   "duration": 2.304,
+   "text": "So you hand it over, and get on with your day."
+  },
+  {
+   "id": "q3",
+   "at": 7.3,
+   "duration": 1.749,
+   "text": "And then it stops. It needs you."
+  },
+  {
+   "id": "q4",
+   "at": 10.3,
+   "duration": 1.28,
+   "text": "Meet Vertex Buddy."
+  },
+  {
+   "id": "q5",
+   "at": 12.8,
+   "duration": 1.963,
+   "text": "It floats above every app on your Mac."
+  },
+  {
+   "id": "q6",
+   "at": 15.8,
+   "duration": 1.621,
+   "text": "No sessions? It sleeps."
+  },
+  {
+   "id": "q7",
+   "at": 18.3,
+   "duration": 1.92,
+   "text": "Sessions open: it looks around."
+  },
+  {
+   "id": "q8",
+   "at": 21.3,
+   "duration": 1.877,
+   "text": "Claude's working: it types along."
+  },
+  {
+   "id": "q9",
+   "at": 24.3,
+   "duration": 2.325,
+   "text": "One finishes: it smiles and waves."
+  },
+  {
+   "id": "q10",
+   "at": 27.8,
+   "duration": 2.133,
+   "text": "One needs you: it hops and chimes."
+  },
+  {
+   "id": "q11",
+   "at": 30.8,
+   "duration": 1.685,
+   "text": "Hover, and see every session."
+  },
+  {
+   "id": "q12",
+   "at": 33.3,
+   "duration": 1.515,
+   "text": "Click, and you're straight back in."
+  },
+  {
+   "id": "q13",
+   "at": 35.8,
+   "duration": 1.707,
+   "text": "Four characters to choose from."
+  },
+  {
+   "id": "q14",
+   "at": 38.8,
+   "duration": 1.984,
+   "text": "Nine behaviours, twelve faces."
+  },
+  {
+   "id": "q15",
+   "at": 41.8,
+   "duration": 3.435,
+   "text": "No hooks. No settings to change. Nothing leaves your Mac."
+  },
+  {
+   "id": "q16",
+   "at": 46.3,
+   "duration": 2.645,
+   "text": "Claude does the work. Vertex keeps you in the loop."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "sound": "whoosh-short.mp3",
+   "volume": 0.42
+  },
+  {
+   "t": 3.45,
+   "sound": "whoosh.mp3",
+   "volume": 0.42
+  },
+  {
+   "t": 6,
+   "sound": "riser.mp3",
+   "volume": 0.3
+  },
+  {
+   "t": 6.95,
+   "sound": "whoosh-short.mp3",
+   "volume": 0.42
+  },
+  {
+   "t": 7.05,
+   "sound": "impact-bass-1.mp3",
+   "volume": 0.6
+  },
+  {
+   "t": 7.6,
+   "sound": "pop.mp3",
+   "volume": 0.45
+  },
+  {
+   "t": 9.95,
+   "sound": "whoosh.mp3",
+   "volume": 0.42
+  },
+  {
+   "t": 10.02,
+   "sound": "impact-bass-1.mp3",
+   "volume": 0.5
+  },
+  {
+   "t": 12.45,
+   "sound": "whoosh-short.mp3",
+   "volume": 0.42
+  },
+  {
+   "t": 15.45,
+   "sound": "whoosh.mp3",
+   "volume": 0.42
+  },
+  {
+   "t": 15.65,
+   "sound": "pop.mp3",
+   "volume": 0.4
+  },
+  {
+   "t": 17.95,
+   "sound": "whoosh-short.mp3",
+   "volume": 0.42
+  },
+  {
+   "t": 18.15,
+   "sound": "pop.mp3",
+   "volume": 0.4
+  },
+  {
+   "t": 20.95,
+   "sound": "whoosh.mp3",
+   "volume": 0.42
+  },
+  {
+   "t": 21.15,
+   "sound": "pop.mp3",
+   "volume": 0.4
+  },
+  {
+   "t": 23.95,
+   "sound": "whoosh-short.mp3",
+   "volume": 0.42
+  },
+  {
+   "t": 24.15,
+   "sound": "pop.mp3",
+   "volume": 0.4
+  },
+  {
+   "t": 24.6,
+   "sound": "pop.mp3",
+   "volume": 0.45
+  },
+  {
+   "t": 27.45,
+   "sound": "whoosh.mp3",
+   "volume": 0.42
+  },
+  {
+   "t": 27.65,
+   "sound": "pop.mp3",
+   "volume": 0.4
+  },
+  {
+   "t": 28.1,
+   "sound": "pop.mp3",
+   "volume": 0.45
+  },
+  {
+   "t": 30.45,
+   "sound": "whoosh-short.mp3",
+   "volume": 0.42
+  },
+  {
+   "t": 31.1,
+   "sound": "pop.mp3",
+   "volume": 0.45
+  },
+  {
+   "t": 32.95,
+   "sound": "whoosh.mp3",
+   "volume": 0.42
+  },
+  {
+   "t": 35.45,
+   "sound": "whoosh-short.mp3",
+   "volume": 0.42
+  },
+  {
+   "t": 35.65,
+   "sound": "pop.mp3",
+   "volume": 0.4
+  },
+  {
+   "t": 38.45,
+   "sound": "whoosh.mp3",
+   "volume": 0.42
+  },
+  {
+   "t": 41.45,
+   "sound": "whoosh-short.mp3",
+   "volume": 0.42
+  },
+  {
+   "t": 45.95,
+   "sound": "whoosh.mp3",
+   "volume": 0.42
+  },
+  {
+   "t": 46.02,
+   "sound": "impact-bass-1.mp3",
+   "volume": 0.6
+  }
+ ]
+}

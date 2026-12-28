@@ -8,6 +8,10 @@ source/launch2/
 source/launch3/
 source/launch4/
 source/launch5/
+source/look-a/
+source/look-b/
+source/look-c/
+source/look-d/
 source/options/.hyperframes/
 # generated video: the rendered films and the footage recorded from the app
 renders/*.mp4
@@ -23,3 +27,15 @@ docs/logs/
 .playwright-mcp/
 # the film builders live in a folder called build, which the app's rule would hide
 !source/build/
+# the promo: its generated project, its footage, and the Switzer font file (free licence, not ours to redistribute; see assets/fonts/README.md)
+source/promo/
+assets/footage-promo/
+assets/fonts/switzer/
+assets/audio/music/vertex-score-promo-*.wav
+assets/audio/music/vertex-voice-promo.wav
+# "Hello, Vertex": its generated project and footage
+source/hello/
+source/hello-reel/
+source/meet/
+source/meet-reel/
+assets/footage-hello/

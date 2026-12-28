@@ -1,0 +1,2 @@
+codec_name=h264 codec_type=video width=1920 height=1080 pix_fmt=yuv420p r_frame_rate=30/1 nb_frames=2409 codec_name=aac codec_type=audio sample_rate=48000 channels=2 r_frame_rate=0/0 nb_frames=3766 duration=80.320000 size=88162188 bit_rate=8781094 
+ I: -15.0 LUFS  LRA: 6.7 LU  Peak: -2.7 dBFS 

@@ -12,6 +12,14 @@
 #   bin/make all               build, check, render
 #   bin/make doctor            tool versions and paths
 #
+#   The promo (bin/make <step> promo) is made the way the FORMA launch film was: voice, build (writes the cue list), music (the
+#   score follows the cue list and writes one mix), build again (links the mix), check, render.
+#
+#   "Meet Vertex" (bin/make <step> meet, and meet-reel for 1080 x 1920) is built by build/meet.mjs for both sizes; it uses hello's
+#   footage, and one mix (bin/make music meet) serves both.
+#   The Reel (bin/make <step> hello-reel) is "Hello, Vertex" composed again at 1080 x 1920. It uses hello's footage and hello's mix,
+#   so only build, check, frames and render are its own.
+#
 # Everything the tools download or cache stays in video/.home; nothing is installed for the user account.
 set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -20,8 +28,9 @@ V="$VIDEO_DIR"; SRC="$V/source"; cd "$SRC"
 APP="$V/../.build/release/ClaudeBuddy"
 cmd="${1:-help}"; shift || true
 # three films: "launch2" (the narrated film, the default), "launch" (the 55 s film before it) and "film" (the first 45 s cut)
-F=launch5; case "${1:-}" in launch5|launch4|launch3|launch2|launch|film) F="$1"; shift ;; esac
-if [ "$F" = launch5 ]; then NAME=vertex-buddy-launch-v5-1920x1080; SPEC="$SRC/footage-launch2.json"; FOOT="$V/assets/footage-launch2"; elif [ "$F" = launch4 ]; then NAME=vertex-buddy-launch-v4-1920x1080; SPEC="$SRC/footage-launch2.json"; FOOT="$V/assets/footage-launch2"; elif [ "$F" = launch3 ]; then NAME=vertex-buddy-launch-v3-1920x1080; SPEC="$SRC/footage-launch2.json"; FOOT="$V/assets/footage-launch2"; elif [ "$F" = launch2 ]; then NAME=vertex-buddy-launch-v2-1920x1080; SPEC="$SRC/footage-launch2.json"; FOOT="$V/assets/footage-launch2"; elif [ "$F" = launch ]; then NAME=vertex-buddy-launch-55s-1920x1080; SPEC="$SRC/footage-launch.json"; FOOT="$V/assets/footage-launch"; else NAME=vertex-buddy-launch-1920x1080; SPEC="$SRC/footage.json"; FOOT="$V/assets/footage"; fi
+F=launch5; case "${1:-}" in meet-reel|meet|hello-reel|hello|promo|look-a|look-b|look-c|look-d|launch5|launch4|launch3|launch2|launch|film) F="$1"; shift ;; esac
+AUD="$F"; BUILD="build/$F.mjs"; BARG="$F"; [ "$F" = meet-reel ] && BUILD="build/meet.mjs"
+if [ "$F" = meet ]; then NAME=vertex-buddy-meet-1920x1080; SPEC="$SRC/footage-hello.json"; FOOT="$V/assets/footage-hello"; elif [ "$F" = meet-reel ]; then NAME=vertex-buddy-meet-reel-1080x1920; SPEC="$SRC/footage-hello.json"; FOOT="$V/assets/footage-hello"; elif [ "$F" = hello-reel ]; then NAME=vertex-buddy-hello-reel-1080x1920; SPEC="$SRC/footage-hello.json"; FOOT="$V/assets/footage-hello"; elif [ "$F" = hello ]; then NAME=vertex-buddy-hello-1920x1080; SPEC="$SRC/footage-hello.json"; FOOT="$V/assets/footage-hello"; elif [ "$F" = promo ]; then NAME=vertex-buddy-promo-1920x1080; SPEC="$SRC/footage-promo.json"; FOOT="$V/assets/footage-promo"; elif [ "${F#look-}" != "$F" ]; then NAME="vertex-buddy-$F-1920x1080"; SPEC="$SRC/footage-launch2.json"; FOOT="$V/assets/footage-launch2"; AUD=looks; BUILD="build/looks.mjs"; elif [ "$F" = launch5 ]; then NAME=vertex-buddy-launch-v5-1920x1080; SPEC="$SRC/footage-launch2.json"; FOOT="$V/assets/footage-launch2"; elif [ "$F" = launch4 ]; then NAME=vertex-buddy-launch-v4-1920x1080; SPEC="$SRC/footage-launch2.json"; FOOT="$V/assets/footage-launch2"; elif [ "$F" = launch3 ]; then NAME=vertex-buddy-launch-v3-1920x1080; SPEC="$SRC/footage-launch2.json"; FOOT="$V/assets/footage-launch2"; elif [ "$F" = launch2 ]; then NAME=vertex-buddy-launch-v2-1920x1080; SPEC="$SRC/footage-launch2.json"; FOOT="$V/assets/footage-launch2"; elif [ "$F" = launch ]; then NAME=vertex-buddy-launch-55s-1920x1080; SPEC="$SRC/footage-launch.json"; FOOT="$V/assets/footage-launch"; else NAME=vertex-buddy-launch-1920x1080; SPEC="$SRC/footage.json"; FOOT="$V/assets/footage"; fi
 # With a music bed the film is mastered to a normal social level. Without one there are only a few sound effects,
 # and pushing those to the same level would make every click and pop loud, so they are kept soft.
 if [ "$F" != film ] || ls "$V/assets/audio/music/"vertex.* >/dev/null 2>&1; then TARGET_LUFS=-15; TARGET_TP=-1.5; else TARGET_LUFS=-24; TARGET_TP=-6; fi
@@ -75,9 +84,9 @@ case "$cmd" in
            say "encode"; for d in "$FOOT"/*/; do n="$(basename "$d")"; [ -f "$d/0000.png" ] || continue
              "$FFMPEG" -hide_banner -loglevel error -y -framerate 30 -i "$d/%04d.png" -vf "format=rgba,pad=ceil(iw/2)*2:ceil(ih/2)*2:0:0:color=0x00000000" -c:v libvpx-vp9 -pix_fmt yuva420p -crf 14 -b:v 0 -g 15 -auto-alt-ref 0 -row-mt 1 "$FOOT/$n.webm"
              done; du -sh "$FOOT"/*.webm | wc -l ;;
-  build)   say "build $F"; node "build/$F.mjs" ;;
-  voice)   say "narration"; node audio/voice.mjs "$F" ;;
-  music)   say "music bed"; "$HYPERFRAMES_PYTHON" audio/music.py "$F" ;;
+  build)   say "build $F"; node "$BUILD" "$BARG" ;;
+  voice)   say "narration"; node audio/voice.mjs "$AUD" ;;
+  music)   if [ "$F" = meet ] || [ "$F" = meet-reel ]; then say "score (music and sounds in one mix, for both sizes)"; "$HYPERFRAMES_PYTHON" audio/score_meet.py; elif [ "$F" = hello ] || [ "$F" = hello-reel ]; then say "score (music and sounds in one mix)"; "$HYPERFRAMES_PYTHON" audio/score_hello.py; elif [ "$F" = promo ]; then say "score (music, sounds and voice in one mix)"; "$HYPERFRAMES_PYTHON" audio/score_promo.py; else say "music bed"; "$HYPERFRAMES_PYTHON" audio/music.py "$AUD"; fi ;;
   check)   say "check"; ./bin/hf check "$F" --json > /dev/null 2>&1 || true; summary ;;
   frames)  at="${1:?times, comma separated}"; mkdir -p "$V/docs/frames/$F"; ./bin/hf snapshot "$F" --at "$at" --no-end --output "$V/docs/frames/$F" | tail -1 ;;
   render)  mkdir -p "$V/renders" "$V/docs/logs"; say "render"

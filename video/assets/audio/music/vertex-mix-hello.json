@@ -1,0 +1,270 @@
+{
+ "film": "hello",
+ "timeline": "storyboard/timeline-hello.json",
+ "timeline_sha256": "248b4efd56a42df1a30d23aba18462db7d275208e33027f5df6389578e961e88",
+ "duration": 52.0,
+ "sample_rate": 48000,
+ "seed": 20261214,
+ "loudness": {
+  "integrated_lufs": -15.73,
+  "true_peak_dbtp": -3.8,
+  "limiter_max_db": 3.91
+ },
+ "limiter_over_1_5_db": [
+  [
+   8.02,
+   8.03,
+   1.66
+  ],
+  [
+   12.0,
+   12.03,
+   2.75
+  ],
+  [
+   14.01,
+   14.03,
+   1.84
+  ],
+  [
+   15.5,
+   15.55,
+   3.03
+  ],
+  [
+   17.0,
+   17.02,
+   2.08
+  ],
+  [
+   17.02,
+   17.04,
+   1.94
+  ],
+  [
+   17.06,
+   17.07,
+   1.52
+  ],
+  [
+   18.5,
+   18.55,
+   2.34
+  ],
+  [
+   28.0,
+   28.15,
+   3.91
+  ],
+  [
+   30.02,
+   30.03,
+   1.51
+  ],
+  [
+   30.06,
+   30.08,
+   1.8
+  ],
+  [
+   34.0,
+   34.01,
+   1.59
+  ],
+  [
+   34.02,
+   34.03,
+   1.53
+  ],
+  [
+   38.0,
+   38.02,
+   2.11
+  ],
+  [
+   40.08,
+   40.1,
+   1.75
+  ],
+  [
+   42.0,
+   42.01,
+   1.68
+  ],
+  [
+   46.5,
+   46.58,
+   2.34
+  ],
+  [
+   46.59,
+   46.61,
+   2.06
+  ]
+ ],
+ "cues_used": [
+  {
+   "type": "tap",
+   "id": "wake-tap",
+   "t": 1.6,
+   "sound": "the tap: a click and a low pluck; then two notes up as it wakes"
+  },
+  {
+   "type": "word",
+   "id": "hello",
+   "t": 2.3,
+   "sound": "a warm C chord and five notes rising"
+  },
+  {
+   "type": "grab",
+   "id": "grab",
+   "t": 4.45,
+   "sound": "the grab: a click"
+  },
+  {
+   "type": "slide",
+   "id": "display-in",
+   "t": 4.9,
+   "sound": "air as the display slides in"
+  },
+  {
+   "type": "drop",
+   "id": "drop",
+   "t": 6.3,
+   "sound": "the drop: a soft thud and two notes down"
+  },
+  {
+   "type": "push",
+   "id": "closer",
+   "t": 7.9,
+   "sound": "a low air as the camera moves closer"
+  },
+  {
+   "type": "slide",
+   "id": "window-over",
+   "t": 9.6,
+   "sound": "a swish"
+  },
+  {
+   "type": "slide",
+   "id": "full-screen",
+   "t": 11.4,
+   "sound": "a swish and a low note as the app fills the screen"
+  },
+  {
+   "type": "state",
+   "id": "state-idle",
+   "t": 14,
+   "sound": "a chord, a bell and a swish, a step higher each time"
+  },
+  {
+   "type": "state",
+   "id": "state-working",
+   "t": 15.5,
+   "sound": "a chord, a bell and a swish, a step higher each time"
+  },
+  {
+   "type": "state",
+   "id": "state-done",
+   "t": 17,
+   "sound": "a chord, a bell and a swish, a step higher each time"
+  },
+  {
+   "type": "state",
+   "id": "state-needsYou",
+   "t": 18.5,
+   "sound": "a chord, a bell and a swish, a step higher each time"
+  },
+  {
+   "type": "line",
+   "id": "five",
+   "t": 20,
+   "sound": "five notes rising, left to right"
+  },
+  {
+   "type": "pop",
+   "id": "bubble",
+   "t": 24.25,
+   "sound": "the bubble: a pop and a two-note chime"
+  },
+  {
+   "type": "tap",
+   "id": "click",
+   "t": 27.5,
+   "sound": "the click, then half a second of nothing"
+  },
+  {
+   "type": "jump",
+   "id": "window",
+   "t": 28,
+   "sound": "the hit: a kick, a bright C chord, bells"
+  },
+  {
+   "type": "slide",
+   "id": "cast-cloud",
+   "t": 32,
+   "sound": "a swish and a note, each higher"
+  },
+  {
+   "type": "slide",
+   "id": "cast-pixel",
+   "t": 32.25,
+   "sound": "a swish and a note, each higher"
+  },
+  {
+   "type": "slide",
+   "id": "cast-robo",
+   "t": 32.5,
+   "sound": "a swish and a note, each higher"
+  },
+  {
+   "type": "slide",
+   "id": "cast-cozy",
+   "t": 32.75,
+   "sound": "a swish and a note, each higher"
+  },
+  {
+   "type": "hop",
+   "id": "cast-hop",
+   "t": 35.6,
+   "sound": "a clap and a bell on the beat as they all turn happy"
+  },
+  {
+   "type": "cut",
+   "id": "faces",
+   "t": 38,
+   "sound": "twelve ticks, one for each face"
+  },
+  {
+   "type": "cut",
+   "id": "nine",
+   "t": 40,
+   "sound": "nine quick notes rising, left to right"
+  },
+  {
+   "type": "card",
+   "id": "hooks",
+   "t": 42,
+   "sound": "a hit and its echo in the hall; nothing else"
+  },
+  {
+   "type": "card",
+   "id": "sent",
+   "t": 43.5,
+   "sound": "a hit and its echo in the hall; nothing else"
+  },
+  {
+   "type": "tap",
+   "id": "pat",
+   "t": 45.8,
+   "sound": "the pat: a click and two happy notes"
+  },
+  {
+   "type": "resolve",
+   "id": "name",
+   "t": 46.5,
+   "sound": "the resolve: C, bells, six notes rising, the hall"
+  }
+ ],
+ "note": "Synthesised by audio/score_hello.py; measured, never listened to. bin/make render raises it to -15 LUFS with one fixed gain."
+}
