@@ -1,0 +1,413 @@
+{
+ "film": "promo",
+ "duration": 80.3,
+ "fps": 30,
+ "beat": [
+  {
+   "t0": 7.3,
+   "bpm": 120,
+   "until": 22
+  },
+  {
+   "t0": 24.75,
+   "bpm": 120,
+   "until": 51.45
+  },
+  {
+   "t0": 66.95,
+   "bpm": 100,
+   "until": 73.25
+  }
+ ],
+ "key": "D major",
+ "note": "Written by build/promo.mjs from build/promo-kit.mjs. The score (audio/score_promo.py) follows these cues; its sidecar names this file's SHA-256.",
+ "cues": [
+  {
+   "type": "tick",
+   "id": "swap1",
+   "t": 0.95,
+   "word": "terminal"
+  },
+  {
+   "type": "tick",
+   "id": "swap2",
+   "t": 1.5,
+   "word": "editor"
+  },
+  {
+   "type": "tick",
+   "id": "swap3",
+   "t": 2,
+   "word": "build"
+  },
+  {
+   "type": "tick",
+   "id": "swap4",
+   "t": 2.45,
+   "word": "tests"
+  },
+  {
+   "type": "tick",
+   "id": "swap5",
+   "t": 2.85,
+   "word": "tab"
+  },
+  {
+   "type": "tick",
+   "id": "swap6",
+   "t": 3.2,
+   "word": "logs"
+  },
+  {
+   "type": "tick",
+   "id": "swap7",
+   "t": 3.5,
+   "word": "again"
+  },
+  {
+   "type": "tick",
+   "id": "swap8",
+   "t": 3.76,
+   "word": "terminal"
+  },
+  {
+   "type": "tick",
+   "id": "swap9",
+   "t": 3.98,
+   "word": "editor"
+  },
+  {
+   "type": "tick",
+   "id": "swap10",
+   "t": 4.18,
+   "word": "build"
+  },
+  {
+   "type": "tick",
+   "id": "swap11",
+   "t": 4.36,
+   "word": "tests"
+  },
+  {
+   "type": "tick",
+   "id": "swap12",
+   "t": 4.52,
+   "word": "tab"
+  },
+  {
+   "type": "tick",
+   "id": "swap13",
+   "t": 4.66,
+   "word": "logs"
+  },
+  {
+   "type": "tick",
+   "id": "swap14",
+   "t": 4.78,
+   "word": "again"
+  },
+  {
+   "type": "stop",
+   "id": "dead-stop",
+   "t": 4.9
+  },
+  {
+   "type": "voice",
+   "id": "v1-check",
+   "t": 5.62,
+   "dur": 1.579,
+   "text": "What if you never had to check?"
+  },
+  {
+   "type": "hit",
+   "id": "press-brief",
+   "t": 7.3
+  },
+  {
+   "type": "type",
+   "id": "type-res",
+   "t": 7.85,
+   "dur": 0.667
+  },
+  {
+   "type": "key",
+   "id": "key-res",
+   "t": 9.65
+  },
+  {
+   "type": "whoosh",
+   "id": "cards",
+   "t": 10.3
+  },
+  {
+   "type": "click",
+   "id": "pick-cozy",
+   "t": 12.3
+  },
+  {
+   "type": "type",
+   "id": "type-brief",
+   "t": 14.3,
+   "dur": 0.917
+  },
+  {
+   "type": "key",
+   "id": "key-brief",
+   "t": 16.9
+  },
+  {
+   "type": "voice",
+   "id": "v2-reads",
+   "t": 17.3,
+   "dur": 2.368,
+   "text": "It reads every session, once a second."
+  },
+  {
+   "type": "land",
+   "id": "row1",
+   "t": 18.22
+  },
+  {
+   "type": "land",
+   "id": "row2",
+   "t": 18.72
+  },
+  {
+   "type": "land",
+   "id": "row3",
+   "t": 19.22
+  },
+  {
+   "type": "land",
+   "id": "row4",
+   "t": 19.72
+  },
+  {
+   "type": "land",
+   "id": "row5",
+   "t": 20.22
+  },
+  {
+   "type": "type",
+   "id": "type-team",
+   "t": 22.05,
+   "dur": 0.458
+  },
+  {
+   "type": "key",
+   "id": "key-team",
+   "t": 24
+  },
+  {
+   "type": "burst",
+   "id": "team-burst",
+   "t": 24.75
+  },
+  {
+   "type": "beat",
+   "id": "team-beat",
+   "t": 24.75,
+   "dur": 20.05
+  },
+  {
+   "type": "voice",
+   "id": "v3-buddy",
+   "t": 25.6,
+   "dur": 2.581,
+   "text": "A little buddy that floats above every app."
+  },
+  {
+   "type": "land",
+   "id": "name1",
+   "t": 25.9
+  },
+  {
+   "type": "land",
+   "id": "name2",
+   "t": 26.02
+  },
+  {
+   "type": "land",
+   "id": "name3",
+   "t": 26.14
+  },
+  {
+   "type": "land",
+   "id": "name4",
+   "t": 26.26
+  },
+  {
+   "type": "land",
+   "id": "name5",
+   "t": 26.38
+  },
+  {
+   "type": "whoosh",
+   "id": "board-up",
+   "t": 28.75
+  },
+  {
+   "type": "type",
+   "id": "type-draw",
+   "t": 32.05,
+   "dur": 0.417
+  },
+  {
+   "type": "key",
+   "id": "key-draw",
+   "t": 33.6
+  },
+  {
+   "type": "pen",
+   "id": "pen-line",
+   "t": 34.25,
+   "dur": 0.8
+  },
+  {
+   "type": "swish",
+   "id": "to-working",
+   "t": 34.75
+  },
+  {
+   "type": "swish",
+   "id": "to-finished",
+   "t": 38.25
+  },
+  {
+   "type": "swish",
+   "id": "to-needs",
+   "t": 41.75
+  },
+  {
+   "type": "type",
+   "id": "type-cost",
+   "t": 44.85,
+   "dur": 0.75
+  },
+  {
+   "type": "key",
+   "id": "key-cost",
+   "t": 47.3
+  },
+  {
+   "type": "voice",
+   "id": "v4-miss",
+   "t": 47.45,
+   "dur": 2.816,
+   "text": "It hops, it chimes, and it won't let you miss it."
+  },
+  {
+   "type": "rise",
+   "id": "bubble-up",
+   "t": 48.25
+  },
+  {
+   "type": "fill",
+   "id": "remind",
+   "t": 49.25,
+   "dur": 1.15
+  },
+  {
+   "type": "type",
+   "id": "type-sign",
+   "t": 51.1,
+   "dur": 0.375
+  },
+  {
+   "type": "key",
+   "id": "key-sign",
+   "t": 52.7
+  },
+  {
+   "type": "hold",
+   "id": "held-note",
+   "t": 52.7,
+   "dur": 1.6
+  },
+  {
+   "type": "press",
+   "id": "press-approve",
+   "t": 54.3
+  },
+  {
+   "type": "ring",
+   "id": "ring",
+   "t": 54.32
+  },
+  {
+   "type": "type",
+   "id": "type-walk",
+   "t": 55.15,
+   "dur": 0.583
+  },
+  {
+   "type": "key",
+   "id": "key-walk",
+   "t": 57.3
+  },
+  {
+   "type": "open",
+   "id": "walk-open",
+   "t": 58
+  },
+  {
+   "type": "voice",
+   "id": "v5-back",
+   "t": 59.3,
+   "dur": 1.643,
+   "text": "One click, and you're back in."
+  },
+  {
+   "type": "field",
+   "id": "colour-field",
+   "t": 66.45
+  },
+  {
+   "type": "swap",
+   "id": "list1",
+   "t": 66.95,
+   "text": "four characters"
+  },
+  {
+   "type": "swap",
+   "id": "list2",
+   "t": 68.15,
+   "text": "nine behaviours"
+  },
+  {
+   "type": "swap",
+   "id": "list3",
+   "t": 69.35,
+   "text": "twelve faces"
+  },
+  {
+   "type": "swap",
+   "id": "list4",
+   "t": 70.55,
+   "text": "no hooks"
+  },
+  {
+   "type": "swap",
+   "id": "list5",
+   "t": 71.75,
+   "text": "nothing sent anywhere"
+  },
+  {
+   "type": "resolve",
+   "id": "resolve",
+   "t": 74.1
+  },
+  {
+   "type": "voice",
+   "id": "v6-name",
+   "t": 74.35,
+   "dur": 1.131,
+   "text": "Vertex Buddy."
+  },
+  {
+   "type": "end",
+   "id": "end",
+   "t": 80.3
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "voice": "af_heart",
+ "note": "The performance of the launch4 narration: each line in phrases, with pace (speed), the pause before the phrase in seconds (gap) and loudness (gain). Build with: node audio/direct.mjs launch4",
+ "lines": [
+  {
+   "id": "v1",
+   "parts": [
+    {
+     "text": "Claude Code can run a whole task.",
+     "speed": 1.0,
+     "gap": 0,
+     "gain": 1.0
+    },
+    {
+     "text": "On its own.",
+     "speed": 0.9,
+     "gap": 0.22,
+     "gain": 1.12
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "parts": [
+    {
+     "text": "So you hand it one...",
+     "speed": 1.0,
+     "gap": 0,
+     "gain": 1.0
+    },
+    {
+     "text": "and get on with your day.",
+     "speed": 1.02,
+     "gap": 0.12,
+     "gain": 1.0
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "parts": [
+    {
+     "text": "Soon, you have three.",
+     "speed": 1.02,
+     "gap": 0,
+     "gain": 1.0
+    },
+    {
+     "text": "Four.",
+     "speed": 1.0,
+     "gap": 0.14,
+     "gain": 1.0
+    },
+    {
+     "text": "Five sessions running.",
+     "speed": 0.98,
+     "gap": 0.14,
+     "gain": 1.06
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "parts": [
+    {
+     "text": "And somewhere in there...",
+     "speed": 0.96,
+     "gap": 0,
+     "gain": 1.0
+    },
+    {
+     "text": "one of them is waiting.",
+     "speed": 0.9,
+     "gap": 0.3,
+     "gain": 1.1
+    },
+    {
+     "text": "For you.",
+     "speed": 0.86,
+     "gap": 0.38,
+     "gain": 1.18
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "parts": [
+    {
+     "text": "Meet Vertex Buddy.",
+     "speed": 0.9,
+     "gap": 0,
+     "gain": 1.15
+    }
+   ]
+  },
+  {
+   "id": "v6",
+   "parts": [
+    {
+     "text": "It floats above every app on your Mac.",
+     "speed": 1.0,
+     "gap": 0,
+     "gain": 1.0
+    },
+    {
+     "text": "And it watches all of them.",
+     "speed": 0.95,
+     "gap": 0.22,
+     "gain": 1.05
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "parts": [
+    {
+     "text": "Who's working.",
+     "speed": 1.0,
+     "gap": 0,
+     "gain": 1.0
+    },
+    {
+     "text": "Who's finished.",
+     "speed": 1.0,
+     "gap": 0.2,
+     "gain": 1.0
+    },
+    {
+     "text": "And who needs you.",
+     "speed": 0.9,
+     "gap": 0.24,
+     "gain": 1.14
+    }
+   ]
+  },
+  {
+   "id": "x1",
+   "parts": [
+    {
+     "text": "No sessions?",
+     "speed": 1.02,
+     "gap": 0,
+     "gain": 1.0
+    },
+    {
+     "text": "It sleeps.",
+     "speed": 0.88,
+     "gap": 0.2,
+     "gain": 1.05
+    }
+   ]
+  },
+  {
+   "id": "x2",
+   "parts": [
+    {
+     "text": "Sessions open?",
+     "speed": 1.02,
+     "gap": 0,
+     "gain": 1.0
+    },
+    {
+     "text": "It looks around.",
+     "speed": 0.95,
+     "gap": 0.18,
+     "gain": 1.0
+    }
+   ]
+  },
+  {
+   "id": "x3",
+   "parts": [
+    {
+     "text": "Claude's working?",
+     "speed": 1.02,
+     "gap": 0,
+     "gain": 1.0
+    },
+    {
+     "text": "It types along.",
+     "speed": 0.95,
+     "gap": 0.18,
+     "gain": 1.0
+    }
+   ]
+  },
+  {
+   "id": "x4",
+   "parts": [
+    {
+     "text": "One finishes?",
+     "speed": 1.02,
+     "gap": 0,
+     "gain": 1.0
+    },
+    {
+     "text": "It smiles, and waves.",
+     "speed": 0.95,
+     "gap": 0.18,
+     "gain": 1.06
+    }
+   ]
+  },
+  {
+   "id": "x5",
+   "parts": [
+    {
+     "text": "One needs you?",
+     "speed": 1.0,
+     "gap": 0,
+     "gain": 1.08
+    },
+    {
+     "text": "It hops. It chimes.",
+     "speed": 0.92,
+     "gap": 0.18,
+     "gain": 1.14
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "parts": [
+    {
+     "text": "Hover, to see every session.",
+     "speed": 1.0,
+     "gap": 0,
+     "gain": 1.0
+    },
+    {
+     "text": "Click...",
+     "speed": 0.9,
+     "gap": 0.26,
+     "gain": 1.12
+    },
+    {
+     "text": "to jump straight in.",
+     "speed": 0.98,
+     "gap": 0.1,
+     "gain": 1.0
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "parts": [
+    {
+     "text": "Four characters.",
+     "speed": 1.0,
+     "gap": 0,
+     "gain": 1.0
+    },
+    {
+     "text": "Nine behaviours.",
+     "speed": 1.0,
+     "gap": 0.2,
+     "gain": 1.0
+    },
+    {
+     "text": "Twelve faces.",
+     "speed": 0.94,
+     "gap": 0.2,
+     "gain": 1.08
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "parts": [
+    {
+     "text": "No hooks.",
+     "speed": 0.95,
+     "gap": 0,
+     "gain": 1.0
+    },
+    {
+     "text": "No settings to change.",
+     "speed": 0.97,
+     "gap": 0.3,
+     "gain": 1.0
+    },
+    {
+     "text": "Nothing leaves your Mac.",
+     "speed": 0.88,
+     "gap": 0.34,
+     "gain": 1.14
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "parts": [
+    {
+     "text": "Claude does the work.",
+     "speed": 0.94,
+     "gap": 0,
+     "gain": 1.0
+    },
+    {
+     "text": "Vertex...",
+     "speed": 0.88,
+     "gap": 0.42,
+     "gain": 1.12
+    },
+    {
+     "text": "keeps you in the loop.",
+     "speed": 0.88,
+     "gap": 0.16,
+     "gain": 1.16
+    }
+   ]
+  }
+ ]
+}

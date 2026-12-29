@@ -1,0 +1,539 @@
+{
+ "film": "promo",
+ "timeline": "storyboard/timeline-promo.json",
+ "timeline_sha256": "49862f326142f2b55773bf84144a26237b098b4b275e52d77fa859f1d293ec0f",
+ "duration": 80.3,
+ "sample_rate": 48000,
+ "seed": 20261214,
+ "loudness": {
+  "integrated_lufs": -15.63,
+  "true_peak_dbtp": -3.8,
+  "gain_db": -0.18,
+  "limiter_max_gr_db": 2.58
+ },
+ "limiter_over_1_5_db": [
+  [
+   4.77,
+   4.79,
+   2.19
+  ],
+  [
+   7.35,
+   7.37,
+   1.73
+  ],
+  [
+   24.75,
+   24.77,
+   1.97
+  ],
+  [
+   25.76,
+   25.77,
+   1.93
+  ],
+  [
+   27.26,
+   27.29,
+   2.26
+  ],
+  [
+   33.75,
+   33.78,
+   2.44
+  ],
+  [
+   34.26,
+   34.3,
+   2.29
+  ],
+  [
+   54.29,
+   54.32,
+   2.58
+  ],
+  [
+   58.0,
+   58.08,
+   2.28
+  ],
+  [
+   58.08,
+   58.09,
+   1.78
+  ],
+  [
+   74.1,
+   74.14,
+   2.34
+  ]
+ ],
+ "voice": [
+  {
+   "id": "v1-check",
+   "t": 5.62,
+   "end": 7.198666666666667,
+   "text": "What if you never had to check?",
+   "lift_db": 0.0,
+   "duck_db": 0.33,
+   "clear_db": 10.67
+  },
+  {
+   "id": "v2-reads",
+   "t": 17.3,
+   "end": 19.668,
+   "text": "It reads every session, once a second.",
+   "lift_db": 0.0,
+   "duck_db": 9.36,
+   "clear_db": 9.35
+  },
+  {
+   "id": "v3-buddy",
+   "t": 25.6,
+   "end": 28.181333333333335,
+   "text": "A little buddy that floats above every app.",
+   "lift_db": 0.0,
+   "duck_db": 7.54,
+   "clear_db": 9.73
+  },
+  {
+   "id": "v4-miss",
+   "t": 47.45,
+   "end": 50.266000000000005,
+   "text": "It hops, it chimes, and it won't let you miss it.",
+   "lift_db": 0.0,
+   "duck_db": 8.02,
+   "clear_db": 10.29
+  },
+  {
+   "id": "v5-back",
+   "t": 59.3,
+   "end": 60.94266666666666,
+   "text": "One click, and you're back in.",
+   "lift_db": 0.0,
+   "duck_db": 7.67,
+   "clear_db": 10.01
+  },
+  {
+   "id": "v6-name",
+   "t": 74.35,
+   "end": 75.48066666666666,
+   "text": "Vertex Buddy.",
+   "lift_db": 1.6,
+   "duck_db": 9.5,
+   "clear_db": 10.06
+  }
+ ],
+ "voice_clear_rule_db": 9.0,
+ "cues_used": [
+  {
+   "type": "tick",
+   "id": "swap1",
+   "t": 0.95,
+   "sound": "tick, pitch 86"
+  },
+  {
+   "type": "tick",
+   "id": "swap2",
+   "t": 1.5,
+   "sound": "tick, pitch 88"
+  },
+  {
+   "type": "tick",
+   "id": "swap3",
+   "t": 2,
+   "sound": "tick, pitch 90"
+  },
+  {
+   "type": "tick",
+   "id": "swap4",
+   "t": 2.45,
+   "sound": "tick, pitch 93"
+  },
+  {
+   "type": "tick",
+   "id": "swap5",
+   "t": 2.85,
+   "sound": "tick, pitch 95"
+  },
+  {
+   "type": "tick",
+   "id": "swap6",
+   "t": 3.2,
+   "sound": "tick, pitch 98"
+  },
+  {
+   "type": "tick",
+   "id": "swap7",
+   "t": 3.5,
+   "sound": "tick, pitch 100"
+  },
+  {
+   "type": "tick",
+   "id": "swap8",
+   "t": 3.76,
+   "sound": "tick, pitch 102"
+  },
+  {
+   "type": "tick",
+   "id": "swap9",
+   "t": 3.98,
+   "sound": "tick, pitch 105"
+  },
+  {
+   "type": "tick",
+   "id": "swap10",
+   "t": 4.18,
+   "sound": "tick, pitch 107"
+  },
+  {
+   "type": "tick",
+   "id": "swap11",
+   "t": 4.36,
+   "sound": "tick, pitch 98"
+  },
+  {
+   "type": "tick",
+   "id": "swap12",
+   "t": 4.52,
+   "sound": "tick, pitch 100"
+  },
+  {
+   "type": "tick",
+   "id": "swap13",
+   "t": 4.66,
+   "sound": "tick, pitch 102"
+  },
+  {
+   "type": "tick",
+   "id": "swap14",
+   "t": 4.78,
+   "sound": "tick, pitch 105"
+  },
+  {
+   "type": "stop",
+   "id": "dead-stop",
+   "t": 4.9,
+   "sound": "everything cut in 0 ms; silence until \"One brief.\""
+  },
+  {
+   "type": "hit",
+   "id": "press-brief",
+   "t": 7.3,
+   "sound": "the hit: kick, a bright D chord, the hall"
+  },
+  {
+   "type": "type",
+   "id": "type-res",
+   "t": 7.85,
+   "sound": "16 soft key taps"
+  },
+  {
+   "type": "type",
+   "id": "type-brief",
+   "t": 14.3,
+   "sound": "22 soft key taps"
+  },
+  {
+   "type": "type",
+   "id": "type-team",
+   "t": 22.05,
+   "sound": "11 soft key taps"
+  },
+  {
+   "type": "type",
+   "id": "type-draw",
+   "t": 32.05,
+   "sound": "10 soft key taps"
+  },
+  {
+   "type": "type",
+   "id": "type-cost",
+   "t": 44.85,
+   "sound": "18 soft key taps"
+  },
+  {
+   "type": "type",
+   "id": "type-sign",
+   "t": 51.1,
+   "sound": "9 soft key taps"
+  },
+  {
+   "type": "type",
+   "id": "type-walk",
+   "t": 55.15,
+   "sound": "14 soft key taps"
+  },
+  {
+   "type": "key",
+   "id": "key-res",
+   "t": 9.65,
+   "sound": "a chime"
+  },
+  {
+   "type": "key",
+   "id": "key-brief",
+   "t": 16.9,
+   "sound": "a chime"
+  },
+  {
+   "type": "key",
+   "id": "key-team",
+   "t": 24,
+   "sound": "a chime"
+  },
+  {
+   "type": "key",
+   "id": "key-draw",
+   "t": 33.6,
+   "sound": "a chime"
+  },
+  {
+   "type": "key",
+   "id": "key-cost",
+   "t": 47.3,
+   "sound": "a chime"
+  },
+  {
+   "type": "key",
+   "id": "key-sign",
+   "t": 52.7,
+   "sound": "a chime"
+  },
+  {
+   "type": "key",
+   "id": "key-walk",
+   "t": 57.3,
+   "sound": "a chime"
+  },
+  {
+   "type": "click",
+   "id": "pick-cozy",
+   "t": 12.3,
+   "sound": "a click"
+  },
+  {
+   "type": "land",
+   "id": "row1",
+   "t": 18.22,
+   "sound": "an answer lands: a rising pluck"
+  },
+  {
+   "type": "land",
+   "id": "row2",
+   "t": 18.72,
+   "sound": "an answer lands: a rising pluck"
+  },
+  {
+   "type": "land",
+   "id": "row3",
+   "t": 19.22,
+   "sound": "an answer lands: a rising pluck"
+  },
+  {
+   "type": "land",
+   "id": "row4",
+   "t": 19.72,
+   "sound": "an answer lands: a rising pluck"
+  },
+  {
+   "type": "land",
+   "id": "row5",
+   "t": 20.22,
+   "sound": "an answer lands: a rising pluck"
+  },
+  {
+   "type": "whoosh",
+   "id": "cards",
+   "t": 10.3,
+   "sound": "a whoosh"
+  },
+  {
+   "type": "whoosh",
+   "id": "board-up",
+   "t": 28.75,
+   "sound": "a whoosh"
+  },
+  {
+   "type": "burst",
+   "id": "team-burst",
+   "t": 24.75,
+   "sound": "the burst: a bell cluster and an impact"
+  },
+  {
+   "type": "beat",
+   "id": "team-beat",
+   "t": 24.75,
+   "sound": "the beat from the burst: kick and bass, hats and claps from bar 3, a lead from bar 5; lighter from the cost"
+  },
+  {
+   "type": "land",
+   "id": "name1",
+   "t": 25.9,
+   "sound": "a name: a light pluck"
+  },
+  {
+   "type": "land",
+   "id": "name2",
+   "t": 26.02,
+   "sound": "a name: a light pluck"
+  },
+  {
+   "type": "land",
+   "id": "name3",
+   "t": 26.14,
+   "sound": "a name: a light pluck"
+  },
+  {
+   "type": "land",
+   "id": "name4",
+   "t": 26.26,
+   "sound": "a name: a light pluck"
+  },
+  {
+   "type": "land",
+   "id": "name5",
+   "t": 26.38,
+   "sound": "a name: a light pluck"
+  },
+  {
+   "type": "pen",
+   "id": "pen-line",
+   "t": 34.25,
+   "sound": "pen strokes"
+  },
+  {
+   "type": "swish",
+   "id": "to-working",
+   "t": 34.75,
+   "sound": "a swish"
+  },
+  {
+   "type": "swish",
+   "id": "to-finished",
+   "t": 38.25,
+   "sound": "a swish"
+  },
+  {
+   "type": "swish",
+   "id": "to-needs",
+   "t": 41.75,
+   "sound": "a swish"
+  },
+  {
+   "type": "rise",
+   "id": "bubble-up",
+   "t": 48.25,
+   "sound": "rows rising"
+  },
+  {
+   "type": "fill",
+   "id": "remind",
+   "t": 49.25,
+   "sound": "a rising fill, then a pluck"
+  },
+  {
+   "type": "hold",
+   "id": "held-note",
+   "t": 52.7,
+   "sound": "one held A, slowly louder"
+  },
+  {
+   "type": "press",
+   "id": "press-approve",
+   "t": 54.3,
+   "sound": "the press"
+  },
+  {
+   "type": "ring",
+   "id": "ring",
+   "t": 54.32,
+   "sound": "a shimmer of four bells and air"
+  },
+  {
+   "type": "open",
+   "id": "walk-open",
+   "t": 58,
+   "sound": "the music opens: a wide G chord, the hall, a low impact"
+  },
+  {
+   "type": "field",
+   "id": "colour-field",
+   "t": 66.45,
+   "sound": "into the field: a rising air, a fall"
+  },
+  {
+   "type": "swap",
+   "id": "list1",
+   "t": 66.95,
+   "sound": "a stab and a swish"
+  },
+  {
+   "type": "swap",
+   "id": "list2",
+   "t": 68.15,
+   "sound": "a stab and a swish"
+  },
+  {
+   "type": "swap",
+   "id": "list3",
+   "t": 69.35,
+   "sound": "a stab and a swish"
+  },
+  {
+   "type": "swap",
+   "id": "list4",
+   "t": 70.55,
+   "sound": "a stab and a swish"
+  },
+  {
+   "type": "swap",
+   "id": "list5",
+   "t": 71.75,
+   "sound": "a stab and a swish"
+  },
+  {
+   "type": "resolve",
+   "id": "resolve",
+   "t": 74.1,
+   "sound": "the resolve: G to D, bells, the hall"
+  },
+  {
+   "type": "voice",
+   "id": "v1-check",
+   "t": 5.62,
+   "sound": "voice take, at -17 LUFS before the mix"
+  },
+  {
+   "type": "voice",
+   "id": "v2-reads",
+   "t": 17.3,
+   "sound": "voice take, at -17 LUFS before the mix"
+  },
+  {
+   "type": "voice",
+   "id": "v3-buddy",
+   "t": 25.6,
+   "sound": "voice take, at -17 LUFS before the mix"
+  },
+  {
+   "type": "voice",
+   "id": "v4-miss",
+   "t": 47.45,
+   "sound": "voice take, at -17 LUFS before the mix"
+  },
+  {
+   "type": "voice",
+   "id": "v5-back",
+   "t": 59.3,
+   "sound": "voice take, at -17 LUFS before the mix"
+  },
+  {
+   "type": "voice",
+   "id": "v6-name",
+   "t": 74.35,
+   "sound": "voice take, at -17 LUFS before the mix"
+  }
+ ],
+ "note": "Synthesised by audio/score_promo.py; measured, never listened to. bin/make master raises it to -15 LUFS with one fixed gain."
+}

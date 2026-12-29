@@ -1,0 +1,120 @@
+{
+ "film": "looks",
+ "voice": "af_heart",
+ "speed": 1.02,
+ "engine": "Kokoro-82M (local, via hyperframes tts)",
+ "lines": [
+  {
+   "id": "q1",
+   "scene": "looks",
+   "text": "Claude Code runs a whole task on its own.",
+   "file": "assets/audio/voice/looks/q1.wav",
+   "duration": 2.432
+  },
+  {
+   "id": "q2",
+   "scene": "looks",
+   "text": "So you hand it over, and get on with your day.",
+   "file": "assets/audio/voice/looks/q2.wav",
+   "duration": 2.304
+  },
+  {
+   "id": "q3",
+   "scene": "looks",
+   "text": "And then it stops. It needs you.",
+   "file": "assets/audio/voice/looks/q3.wav",
+   "duration": 1.749
+  },
+  {
+   "id": "q4",
+   "scene": "looks",
+   "text": "Meet Vertex Buddy.",
+   "file": "assets/audio/voice/looks/q4.wav",
+   "duration": 1.28
+  },
+  {
+   "id": "q5",
+   "scene": "looks",
+   "text": "It floats above every app on your Mac.",
+   "file": "assets/audio/voice/looks/q5.wav",
+   "duration": 1.963
+  },
+  {
+   "id": "q6",
+   "scene": "looks",
+   "text": "No sessions? It sleeps.",
+   "file": "assets/audio/voice/looks/q6.wav",
+   "duration": 1.621
+  },
+  {
+   "id": "q7",
+   "scene": "looks",
+   "text": "Sessions open: it looks around.",
+   "file": "assets/audio/voice/looks/q7.wav",
+   "duration": 1.92
+  },
+  {
+   "id": "q8",
+   "scene": "looks",
+   "text": "Claude's working: it types along.",
+   "file": "assets/audio/voice/looks/q8.wav",
+   "duration": 1.877
+  },
+  {
+   "id": "q9",
+   "scene": "looks",
+   "text": "One finishes: it smiles and waves.",
+   "file": "assets/audio/voice/looks/q9.wav",
+   "duration": 2.325
+  },
+  {
+   "id": "q10",
+   "scene": "looks",
+   "text": "One needs you: it hops and chimes.",
+   "file": "assets/audio/voice/looks/q10.wav",
+   "duration": 2.133
+  },
+  {
+   "id": "q11",
+   "scene": "looks",
+   "text": "Hover, and see every session.",
+   "file": "assets/audio/voice/looks/q11.wav",
+   "duration": 1.685
+  },
+  {
+   "id": "q12",
+   "scene": "looks",
+   "text": "Click, and you're straight back in.",
+   "file": "assets/audio/voice/looks/q12.wav",
+   "duration": 1.515
+  },
+  {
+   "id": "q13",
+   "scene": "looks",
+   "text": "Four characters to choose from.",
+   "file": "assets/audio/voice/looks/q13.wav",
+   "duration": 1.707
+  },
+  {
+   "id": "q14",
+   "scene": "looks",
+   "text": "Nine behaviours, twelve faces.",
+   "file": "assets/audio/voice/looks/q14.wav",
+   "duration": 1.984
+  },
+  {
+   "id": "q15",
+   "scene": "looks",
+   "text": "No hooks. No settings to change. Nothing leaves your Mac.",
+   "file": "assets/audio/voice/looks/q15.wav",
+   "duration": 3.435
+  },
+  {
+   "id": "q16",
+   "scene": "looks",
+   "text": "Claude does the work. Vertex keeps you in the loop.",
+   "file": "assets/audio/voice/looks/q16.wav",
+   "duration": 2.645
+  }
+ ]
+}

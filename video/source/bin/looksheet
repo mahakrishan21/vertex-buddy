@@ -1,0 +1,6 @@
+#!/bin/bash
+# bin/looksheet look-a : six frames of one look's new shots, tiled into docs/frames/<look>-sheet.jpg
+set -e; HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"; cd "$HERE/.."; L="$1"; FF=node_modules/ffmpeg-static/ffmpeg
+./bin/make frames "$L" "16.8,26.0,32.0,40.4,44.0,52.0" >/dev/null 2>&1
+mkdir -p "../docs/frames/$L-s"; i=0; for f in ../docs/frames/$L/frame-0[0-5]-*.png; do i=$((i+1)); $FF -hide_banner -loglevel error -y -i "$f" -vf scale=640:-1 "../docs/frames/$L-s/$i.png"; done
+$FF -hide_banner -loglevel error -y -pattern_type glob -i "../docs/frames/$L-s/*.png" -vf "tile=3x2:padding=6:color=0x111114" -frames:v 1 "../docs/frames/$L-sheet.jpg"

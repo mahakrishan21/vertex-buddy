@@ -1,0 +1,273 @@
+{
+ "film": "meet",
+ "timeline": "storyboard/timeline-meet.json",
+ "timeline_sha256": "92c406b99751fce7470885bbfd96f6a30880580146c94721edd0ff04d9fb72b5",
+ "duration": 52.0,
+ "sample_rate": 48000,
+ "seed": 20261214,
+ "loudness": {
+  "integrated_lufs": -15.53,
+  "true_peak_dbtp": -3.8,
+  "limiter_max_db": 2.25
+ },
+ "limiter_over_1_5_db": [
+  [
+   28.0,
+   28.02,
+   2.12
+  ],
+  [
+   28.02,
+   28.05,
+   2.25
+  ],
+  [
+   42.02,
+   42.04,
+   2.13
+  ]
+ ],
+ "cues_used": [
+  {
+   "type": "type",
+   "id": "type-hello",
+   "t": 6,
+   "sound": "a soft key for every letter"
+  },
+  {
+   "type": "type",
+   "id": "type-desk1",
+   "t": 8.1,
+   "sound": "a soft key for every letter"
+  },
+  {
+   "type": "type",
+   "id": "type-need",
+   "t": 24.4,
+   "sound": "a soft key for every letter"
+  },
+  {
+   "type": "type",
+   "id": "type-mark",
+   "t": 46.5,
+   "sound": "a soft key for every letter"
+  },
+  {
+   "type": "slot",
+   "id": "slot-1",
+   "t": 0.4,
+   "sound": "a bright note and a flick of air as the word changes"
+  },
+  {
+   "type": "slot",
+   "id": "slot-2",
+   "t": 0.8,
+   "sound": "a bright note and a flick of air as the word changes"
+  },
+  {
+   "type": "slot",
+   "id": "slot-3",
+   "t": 1.2,
+   "sound": "a bright note and a flick of air as the word changes"
+  },
+  {
+   "type": "tap",
+   "id": "chip-tap",
+   "t": 3.5,
+   "sound": "the tap: a click, a low pluck, two notes up as the face smiles"
+  },
+  {
+   "type": "burst",
+   "id": "burst-open",
+   "t": 3.6,
+   "sound": "a rush of air and an impact across the cut"
+  },
+  {
+   "type": "tap",
+   "id": "wake-tap",
+   "t": 5.6,
+   "sound": "the tap: a click and a low pluck; then two notes up as it wakes"
+  },
+  {
+   "type": "word",
+   "id": "hello",
+   "t": 6,
+   "sound": "a bright C chord and five notes rising"
+  },
+  {
+   "type": "fly",
+   "id": "desk-fly",
+   "t": 9.6,
+   "sound": "air as the line flies up"
+  },
+  {
+   "type": "slide",
+   "id": "display-in",
+   "t": 9.75,
+   "sound": "air as the display rises"
+  },
+  {
+   "type": "drop",
+   "id": "drop",
+   "t": 10.55,
+   "sound": "the landing: a soft thud and two notes"
+  },
+  {
+   "type": "pop",
+   "id": "win-0",
+   "t": 10.25,
+   "sound": "a soft pluck as the window pops in"
+  },
+  {
+   "type": "pop",
+   "id": "win-1",
+   "t": 10.45,
+   "sound": "a soft pluck as the window pops in"
+  },
+  {
+   "type": "pop",
+   "id": "win-2",
+   "t": 10.65,
+   "sound": "a soft pluck as the window pops in"
+  },
+  {
+   "type": "slide",
+   "id": "window-over",
+   "t": 11,
+   "sound": "a swish"
+  },
+  {
+   "type": "slide",
+   "id": "full-screen",
+   "t": 12.6,
+   "sound": "a swish as the app fills the screen"
+  },
+  {
+   "type": "state",
+   "id": "state-idle",
+   "t": 14,
+   "sound": "a wide chord, a bell and a swish, a step higher each time"
+  },
+  {
+   "type": "state",
+   "id": "state-working",
+   "t": 15.5,
+   "sound": "a wide chord, a bell and a swish, a step higher each time"
+  },
+  {
+   "type": "state",
+   "id": "state-done",
+   "t": 17,
+   "sound": "a wide chord, a bell and a swish, a step higher each time"
+  },
+  {
+   "type": "state",
+   "id": "state-needsYou",
+   "t": 18.5,
+   "sound": "a wide chord, a bell and a swish, a step higher each time"
+  },
+  {
+   "type": "line",
+   "id": "five",
+   "t": 20,
+   "sound": "five notes rising, left to right"
+  },
+  {
+   "type": "pop",
+   "id": "bubble",
+   "t": 24.25,
+   "sound": "the bubble: a pop and a two-note chime"
+  },
+  {
+   "type": "push",
+   "id": "need-zoom",
+   "t": 25.7,
+   "sound": "a low air as the camera moves in"
+  },
+  {
+   "type": "tap",
+   "id": "click",
+   "t": 27.5,
+   "sound": "the click, then half a second of nothing"
+  },
+  {
+   "type": "jump",
+   "id": "window",
+   "t": 28,
+   "sound": "the drop: an impact, a bright C chord, bells"
+  },
+  {
+   "type": "burst",
+   "id": "cast-sweep",
+   "t": 31.6,
+   "sound": "a rush of air and an impact across the cut"
+  },
+  {
+   "type": "slide",
+   "id": "cast-cloud",
+   "t": 32,
+   "sound": "a swish and a note, each higher"
+  },
+  {
+   "type": "slide",
+   "id": "cast-pixel",
+   "t": 32.25,
+   "sound": "a swish and a note, each higher"
+  },
+  {
+   "type": "slide",
+   "id": "cast-robo",
+   "t": 32.5,
+   "sound": "a swish and a note, each higher"
+  },
+  {
+   "type": "slide",
+   "id": "cast-cozy",
+   "t": 32.75,
+   "sound": "a swish and a note, each higher"
+  },
+  {
+   "type": "hop",
+   "id": "cast-hop",
+   "t": 35.6,
+   "sound": "a clap and a bell on the beat as they all turn happy"
+  },
+  {
+   "type": "cut",
+   "id": "faces",
+   "t": 38,
+   "sound": "twelve ticks, one for each face"
+  },
+  {
+   "type": "cut",
+   "id": "nine",
+   "t": 40,
+   "sound": "nine quick notes rising, left to right"
+  },
+  {
+   "type": "card",
+   "id": "hooks",
+   "t": 42,
+   "sound": "an impact and its echo in the hall; nothing else"
+  },
+  {
+   "type": "card",
+   "id": "sent",
+   "t": 43.5,
+   "sound": "an impact and its echo in the hall; nothing else"
+  },
+  {
+   "type": "tap",
+   "id": "pat",
+   "t": 45.8,
+   "sound": "the pat: a click and two happy notes"
+  },
+  {
+   "type": "resolve",
+   "id": "name",
+   "t": 46.5,
+   "sound": "the resolve: an impact, a wide C chord, bells, six notes rising, the hall"
+  }
+ ],
+ "note": "Synthesised by audio/score_meet.py; measured, never listened to. bin/make render raises it to -15 LUFS with one fixed gain."
+}

@@ -1,0 +1,29 @@
+{
+ "file": "assets/audio/music/looks-bed.wav",
+ "format": "looks",
+ "seconds": 55.0,
+ "bpm": 120,
+ "key": "D minor, opening to F major",
+ "opens_at": 10,
+ "peak_dbfs": -3.3,
+ "rms_dbfs": -20.13,
+ "ducked_under": [
+  "q1",
+  "q2",
+  "q3",
+  "q4",
+  "q5",
+  "q6",
+  "q7",
+  "q8",
+  "q9",
+  "q10",
+  "q11",
+  "q12",
+  "q13",
+  "q14",
+  "q15",
+  "q16"
+ ],
+ "origin": "written and synthesised for this film by source/audio/music.py; no samples"
+}

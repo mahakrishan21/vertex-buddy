@@ -1,0 +1,152 @@
+{
+ "film": "hello",
+ "duration": 52,
+ "fps": 30,
+ "beat": {
+  "bpm": 120,
+  "t0": 0
+ },
+ "note": "Written by build/hello.mjs from build/hello-kit.mjs. The score follows these cues.",
+ "cues": [
+  {
+   "type": "tap",
+   "id": "wake-tap",
+   "t": 1.6
+  },
+  {
+   "type": "word",
+   "id": "hello",
+   "t": 2.3
+  },
+  {
+   "type": "grab",
+   "id": "grab",
+   "t": 4.45
+  },
+  {
+   "type": "slide",
+   "id": "display-in",
+   "t": 4.9
+  },
+  {
+   "type": "drop",
+   "id": "drop",
+   "t": 6.3
+  },
+  {
+   "type": "push",
+   "id": "closer",
+   "t": 7.9
+  },
+  {
+   "type": "slide",
+   "id": "window-over",
+   "t": 9.6
+  },
+  {
+   "type": "slide",
+   "id": "full-screen",
+   "t": 11.4
+  },
+  {
+   "type": "state",
+   "id": "state-idle",
+   "t": 14
+  },
+  {
+   "type": "state",
+   "id": "state-working",
+   "t": 15.5
+  },
+  {
+   "type": "state",
+   "id": "state-done",
+   "t": 17
+  },
+  {
+   "type": "state",
+   "id": "state-needsYou",
+   "t": 18.5
+  },
+  {
+   "type": "line",
+   "id": "five",
+   "t": 20
+  },
+  {
+   "type": "pop",
+   "id": "bubble",
+   "t": 24.25
+  },
+  {
+   "type": "tap",
+   "id": "click",
+   "t": 27.5
+  },
+  {
+   "type": "jump",
+   "id": "window",
+   "t": 28
+  },
+  {
+   "type": "slide",
+   "id": "cast-cloud",
+   "t": 32
+  },
+  {
+   "type": "slide",
+   "id": "cast-pixel",
+   "t": 32.25
+  },
+  {
+   "type": "slide",
+   "id": "cast-robo",
+   "t": 32.5
+  },
+  {
+   "type": "slide",
+   "id": "cast-cozy",
+   "t": 32.75
+  },
+  {
+   "type": "hop",
+   "id": "cast-hop",
+   "t": 35.6
+  },
+  {
+   "type": "cut",
+   "id": "faces",
+   "t": 38
+  },
+  {
+   "type": "cut",
+   "id": "nine",
+   "t": 40
+  },
+  {
+   "type": "card",
+   "id": "hooks",
+   "t": 42
+  },
+  {
+   "type": "card",
+   "id": "sent",
+   "t": 43.5
+  },
+  {
+   "type": "tap",
+   "id": "pat",
+   "t": 45.8
+  },
+  {
+   "type": "resolve",
+   "id": "name",
+   "t": 46.5
+  },
+  {
+   "type": "end",
+   "id": "end",
+   "t": 52
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "film": "launch4",
+ "voice": "af_heart",
+ "engine": "Kokoro-82M (local, via hyperframes tts), performed phrase by phrase",
+ "lines": [
+  {
+   "id": "v1",
+   "text": "Claude Code can run a whole task. On its own.",
+   "file": "assets/audio/voice/launch4/v1.wav",
+   "duration": 3.1
+  },
+  {
+   "id": "v2",
+   "text": "So you hand it one... and get on with your day.",
+   "file": "assets/audio/voice/launch4/v2.wav",
+   "duration": 2.595
+  },
+  {
+   "id": "v3",
+   "text": "Soon, you have three. Four. Five sessions running.",
+   "file": "assets/audio/voice/launch4/v3.wav",
+   "duration": 3.544
+  },
+  {
+   "id": "v4",
+   "text": "And somewhere in there... one of them is waiting. For you.",
+   "file": "assets/audio/voice/launch4/v4.wav",
+   "duration": 4.456
+  },
+  {
+   "id": "v5",
+   "text": "Meet Vertex Buddy.",
+   "file": "assets/audio/voice/launch4/v5.wav",
+   "duration": 1.429
+  },
+  {
+   "id": "v6",
+   "text": "It floats above every app on your Mac. And it watches all of them.",
+   "file": "assets/audio/voice/launch4/v6.wav",
+   "duration": 3.74
+  },
+  {
+   "id": "v7",
+   "text": "Who's working. Who's finished. And who needs you.",
+   "file": "assets/audio/voice/launch4/v7.wav",
+   "duration": 3.491
+  },
+  {
+   "id": "x1",
+   "text": "No sessions? It sleeps.",
+   "file": "assets/audio/voice/launch4/x1.wav",
+   "duration": 2.184
+  },
+  {
+   "id": "x2",
+   "text": "Sessions open? It looks around.",
+   "file": "assets/audio/voice/launch4/x2.wav",
+   "duration": 2.399
+  },
+  {
+   "id": "x3",
+   "text": "Claude's working? It types along.",
+   "file": "assets/audio/voice/launch4/x3.wav",
+   "duration": 2.356
+  },
+  {
+   "id": "x4",
+   "text": "One finishes? It smiles, and waves.",
+   "file": "assets/audio/voice/launch4/x4.wav",
+   "duration": 2.655
+  },
+  {
+   "id": "x5",
+   "text": "One needs you? It hops. It chimes.",
+   "file": "assets/audio/voice/launch4/x5.wav",
+   "duration": 2.548
+  },
+  {
+   "id": "v8",
+   "text": "Hover, to see every session. Click... to jump straight in.",
+   "file": "assets/audio/voice/launch4/v8.wav",
+   "duration": 4.072
+  },
+  {
+   "id": "v9",
+   "text": "Four characters. Nine behaviours. Twelve faces.",
+   "file": "assets/audio/voice/launch4/v9.wav",
+   "duration": 3.771
+  },
+  {
+   "id": "v10",
+   "text": "No hooks. No settings to change. Nothing leaves your Mac.",
+   "file": "assets/audio/voice/launch4/v10.wav",
+   "duration": 4.48
+  },
+  {
+   "id": "v11",
+   "text": "Claude does the work. Vertex... keeps you in the loop.",
+   "file": "assets/audio/voice/launch4/v11.wav",
+   "duration": 4.143
+  }
+ ]
+}
